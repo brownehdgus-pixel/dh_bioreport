@@ -1,6 +1,626 @@
 {
   "reports": [
     {
+      "reportDate": "2026-12-09",
+      "title": "2026-12-09 바이오 투자 인텔리전스",
+      "executiveHighlights": [
+        {
+          "rank": 1,
+          "itemId": "2026-12-09-0001",
+          "headline": "Genmab and AbbVie delay epcoritamab filing over Phase 3 data discrepancy",
+          "investmentTakeaway": "[이벤트] Phase 3 데이터 불일치로 인해 Genmab와 AbbVie가 epcoritamab의 제출을 지연 — Genmab, 항체, 비호지킨 림프종, 3상, 지연 중  \n[중요도] 임상 데이터의 불일치는 승인 지연을 초래할 수 있어 시장성과 기술성에 부정적 영향을 미침  \n[국내관련성] 국내 관련 회사인 한미약품이 유사한 항체 치료제를 개발 중으로, 시장 경쟁에 영향을 받을 수 있음  \n[액션] 리스크 체크 — 임상 데이터 문제로 인한 추가 리스크를 반영해야 함"
+        },
+        {
+          "rank": 2,
+          "itemId": "2026-12-09-0002",
+          "headline": "[ClinicalTrials] A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity…",
+          "investmentTakeaway": "[이벤트] 티르제파타이드(LY3298176) 임상 3상 연구 진행 중 — Eli Lilly, 모달리티: 펩타이드, 적응증: 비만, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 비만 치료제 시장에서 티르제파타이드의 경쟁력을 높일 수 있음  \n[국내관련성] 국내 비상장사인 제넥신과 관련된 비만 치료제 개발에 영향을 줄 수 있음  \n[액션] Watch + 비만 치료제 시장의 변화에 따라 추적할 가치가 있음"
+        },
+        {
+          "rank": 3,
+          "itemId": "2026-12-09-0003",
+          "headline": "[ClinicalTrials] Study of Atropine Therapeutic Effect on Myopic Progression (Phase 3, COMPLETED)",
+          "investmentTakeaway": "[이벤트] 임상 3상 완료 — LitePharmTech Co., Ltd., 모달리티: LPTAT, 적응증: 근시, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 근시 치료 시장에서의 경쟁력 강화에 중요한 신호  \n[국내관련성] 국내 비상장사인 A사와 유사한 적응증을 가진 후보가 있어 경쟁 분석에 유용  \n[액션] Watch + 임상 결과에 따른 시장 반응을 추적할 필요가 있음"
+        },
+        {
+          "rank": 4,
+          "itemId": "2026-12-09-0004",
+          "headline": "[ClinicalTrials] A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease (Phase 3, ACTIVE_NOT_RECRUITING)",
+          "investmentTakeaway": "[이벤트] 제3상 임상시험이 진행 중이다 — Zenas BioPharma, 모달리티: 항체, 적응증: IgG4 관련 질환, 단계: 3상, 상태: ACTIVE_NOT_RECRUITING  \n[중요도] 성공적인 결과는 IgG4 관련 질환 치료에 중요한 치료 옵션을 제공할 수 있다 — 성공 관점  \n[국내관련성] 국내 비상장사인 에이치엘비생명과학이 유사한 적응증을 연구 중이다.  \n[액션] Watch + IgG4 관련 질환 치료 시장의 발전 가능성을 주목할 필요가 있다."
+        },
+        {
+          "rank": 5,
+          "itemId": "2026-12-09-0007",
+          "headline": "식약처, 의료기기 허가·심사 업무설명회 개최",
+          "investmentTakeaway": "[이벤트] 식약처가 의료기기 허가·심사 업무설명회를 개최 — 식품의약품안전처, 의료기기, 허가·심사, 구속력 없는 협약 단계, 10일 개최 예정  \n[중요도] 의료기기 산업의 규제 개선과 최신 심사 기준 안내는 시장 진입 장벽을 낮출 수 있어 중요하다 — 규제  \n[국내관련성] 국내 의료기기 기업들이 새로운 심사 기준에 따라 영향을 받을 수 있다 — 관련 기업으로는 메디톡스, 셀트리온 등이 있다.  \n[액션] Watch + 의료기기 시장의 규제 변화가 향후 투자 및 기술 개발에 미칠 영향을 주의 깊게 살펴볼 필요가 있다."
+        }
+      ],
+      "summaryLines": [
+        "[이벤트] Phase 3 데이터 불일치로 인해 Genmab와 AbbVie가 epcoritamab의 제출을 지연 — Genmab, 항체, 비호지킨 림프종, 3상, 지연 중  \n[중요도] 임상 데이터의 불일치는 승인 지연을 초래할 수 있어 시장성과 기술성에 부정적 영향을 미침  \n[국내관련성] 국내 관련 회사인 한미약품이 유사한 항체 치료제를 개발 중으로, 시장 경쟁에 영향을 받을 수 있음  \n[액션] 리스크 체크 — 임상 데이터 문제로 인한 추가 리스크를 반영해야 함",
+        "[이벤트] 티르제파타이드(LY3298176) 임상 3상 연구 진행 중 — Eli Lilly, 모달리티: 펩타이드, 적응증: 비만, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 비만 치료제 시장에서 티르제파타이드의 경쟁력을 높일 수 있음  \n[국내관련성] 국내 비상장사인 제넥신과 관련된 비만 치료제 개발에 영향을 줄 수 있음  \n[액션] Watch + 비만 치료제 시장의 변화에 따라 추적할 가치가 있음",
+        "[이벤트] 임상 3상 완료 — LitePharmTech Co., Ltd., 모달리티: LPTAT, 적응증: 근시, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 근시 치료 시장에서의 경쟁력 강화에 중요한 신호  \n[국내관련성] 국내 비상장사인 A사와 유사한 적응증을 가진 후보가 있어 경쟁 분석에 유용  \n[액션] Watch + 임상 결과에 따른 시장 반응을 추적할 필요가 있음",
+        "[이벤트] 제3상 임상시험이 진행 중이다 — Zenas BioPharma, 모달리티: 항체, 적응증: IgG4 관련 질환, 단계: 3상, 상태: ACTIVE_NOT_RECRUITING  \n[중요도] 성공적인 결과는 IgG4 관련 질환 치료에 중요한 치료 옵션을 제공할 수 있다 — 성공 관점  \n[국내관련성] 국내 비상장사인 에이치엘비생명과학이 유사한 적응증을 연구 중이다.  \n[액션] Watch + IgG4 관련 질환 치료 시장의 발전 가능성을 주목할 필요가 있다.",
+        "[이벤트] 식약처가 의료기기 허가·심사 업무설명회를 개최 — 식품의약품안전처, 의료기기, 허가·심사, 구속력 없는 협약 단계, 10일 개최 예정  \n[중요도] 의료기기 산업의 규제 개선과 최신 심사 기준 안내는 시장 진입 장벽을 낮출 수 있어 중요하다 — 규제  \n[국내관련성] 국내 의료기기 기업들이 새로운 심사 기준에 따라 영향을 받을 수 있다 — 관련 기업으로는 메디톡스, 셀트리온 등이 있다.  \n[액션] Watch + 의료기기 시장의 규제 변화가 향후 투자 및 기술 개발에 미칠 영향을 주의 깊게 살펴볼 필요가 있다."
+      ],
+      "sections": [
+        "domestic",
+        "global",
+        "regulatory",
+        "modality",
+        "paper",
+        "general"
+      ],
+      "items": [
+        {
+          "id": "2026-12-09-0001",
+          "title": "Genmab and AbbVie delay epcoritamab filing over Phase 3 data discrepancy - European Biotechnology Magazine",
+          "source": "Google News",
+          "date": "2026-12-07",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "Genmab and AbbVie delay epcoritamab filing over Phase 3 data discrepancy European Biotechnology Magazine",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] Phase 3 데이터 불일치로 인해 Genmab와 AbbVie가 epcoritamab의 제출을 지연 — Genmab, 항체, 비호지킨 림프종, 3상, 지연 중  \n[중요도] 임상 데이터의 불일치는 승인 지연을 초래할 수 있어 시장성과 기술성에 부정적 영향을 미침  \n[국내관련성] 국내 관련 회사인 한미약품이 유사한 항체 치료제를 개발 중으로, 시장 경쟁에 영향을 받을 수 있음  \n[액션] 리스크 체크 — 임상 데이터 문제로 인한 추가 리스크를 반영해야 함",
+          "keywords": [
+            "bispecific antibody",
+            "Genmab",
+            "and",
+            "AbbVie",
+            "delay",
+            "epcoritamab"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM0l1dmY4SFFHZWpESTgzLU9kekdUbFVsVjhKTUpvbExZSXl6NWozcmYzcFI5VW1vRlFvdTN3YkxPeHpnMzI4TVBheWNqbG9HaUxUVVJ3TURjQlk5eTFlZUVaX0lDUlZNbjRQT0lFUUxHd2YwRVNYQk8zUWhtR2VpMklUN21IbDhYM0pVSTJjX01wb3ZOakNyeWlJdXZTOURoMDFuS1Vfd1NKbTRNVjVFemREZHNWUzczM2xWTg?oc=5"
+        },
+        {
+          "id": "2026-12-09-0002",
+          "title": "[ClinicalTrials] A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity (Phase 3, ACTIVE_NOT_RECRUITING)",
+          "source": "ClinicalTrials.gov",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "[ClinicalTrials] A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity (Phase 3, ACTIVE_NOT_RECRUITING). NCT ID: NCT05556512 | Sponsor: Eli Lilly and Company | Condition: Obesity, Overweight | Phase: Phase 3 | Status: ACTIVE_NOT_RECRUITING. This study will investigate the effect of tirzepatide on the reduction of…",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 티르제파타이드(LY3298176) 임상 3상 연구 진행 중 — Eli Lilly, 모달리티: 펩타이드, 적응증: 비만, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 비만 치료제 시장에서 티르제파타이드의 경쟁력을 높일 수 있음  \n[국내관련성] 국내 비상장사인 제넥신과 관련된 비만 치료제 개발에 영향을 줄 수 있음  \n[액션] Watch + 비만 치료제 시장의 변화에 따라 추적할 가치가 있음",
+          "keywords": [
+            "ClinicalTrials.gov",
+            "ClinicalTrials",
+            "Study",
+            "Tirzepatide",
+            "LY3298176",
+            "the"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://clinicaltrials.gov/study/NCT05556512"
+        },
+        {
+          "id": "2026-12-09-0003",
+          "title": "[ClinicalTrials] Study of Atropine Therapeutic Effect on Myopic Progression (Phase 3, COMPLETED)",
+          "source": "ClinicalTrials.gov",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "[ClinicalTrials] Study of Atropine Therapeutic Effect on Myopic Progression (Phase 3, COMPLETED). NCT ID: NCT05529056 | Sponsor: LitePharmTech Co., Ltd. | Condition: Myopia, Children | Phase: Phase 3 | Status: COMPLETED. This study is to evaluate the therapeutic effect and safety of LPTAT in children with myopia.",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 임상 3상 완료 — LitePharmTech Co., Ltd., 모달리티: LPTAT, 적응증: 근시, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 근시 치료 시장에서의 경쟁력 강화에 중요한 신호  \n[국내관련성] 국내 비상장사인 A사와 유사한 적응증을 가진 후보가 있어 경쟁 분석에 유용  \n[액션] Watch + 임상 결과에 따른 시장 반응을 추적할 필요가 있음",
+          "keywords": [
+            "ClinicalTrials.gov",
+            "ClinicalTrials",
+            "Study",
+            "Atropine",
+            "Therapeutic",
+            "Effect"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://clinicaltrials.gov/study/NCT05529056"
+        },
+        {
+          "id": "2026-12-09-0004",
+          "title": "[ClinicalTrials] A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease (Phase 3, ACTIVE_NOT_RECRUITING)",
+          "source": "ClinicalTrials.gov",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "[ClinicalTrials] A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease (Phase 3, ACTIVE_NOT_RECRUITING). NCT ID: NCT05662241 | Sponsor: Zenas BioPharma (USA), LLC | Condition: IgG4 Related Disease | Phase: Phase 3 | Status: ACTIVE_NOT_RECRUITING. This study aims to examine the efficacy and safety of obexelimab for the prevention of flare of IgG4-related…",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 제3상 임상시험이 진행 중이다 — Zenas BioPharma, 모달리티: 항체, 적응증: IgG4 관련 질환, 단계: 3상, 상태: ACTIVE_NOT_RECRUITING  \n[중요도] 성공적인 결과는 IgG4 관련 질환 치료에 중요한 치료 옵션을 제공할 수 있다 — 성공 관점  \n[국내관련성] 국내 비상장사인 에이치엘비생명과학이 유사한 적응증을 연구 중이다.  \n[액션] Watch + IgG4 관련 질환 치료 시장의 발전 가능성을 주목할 필요가 있다.",
+          "keywords": [
+            "ClinicalTrials.gov",
+            "ClinicalTrials",
+            "Phase",
+            "Study",
+            "Obexelimab",
+            "Patients"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://clinicaltrials.gov/study/NCT05662241"
+        },
+        {
+          "id": "2026-12-09-0005",
+          "title": "[ClinicalTrials] A Study to Investigate GB-0895 Adjunctive Therapy in Adults and Adolescents With Severe Uncontrolled Asthma (SOLAIRIA-1) (Phase 3, RECRUITING)",
+          "source": "ClinicalTrials.gov",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "[ClinicalTrials] A Study to Investigate GB-0895 Adjunctive Therapy in Adults and Adolescents With Severe Uncontrolled Asthma (SOLAIRIA-1) (Phase 3, RECRUITING). NCT ID: NCT07276724 | Sponsor: Generate Biomedicines | Condition: Severe Asthma | Phase: Phase 3 | Status: RECRUITING. The objective of this study is to assess the potential for GB-0895 to improve the health…",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] GB-0895가 중증 조절되지 않는 천식 환자를 대상으로 하는 3상 임상시험에 진입 — Generate Biomedicines, 모달리티: 생물의약품, 적응증: 중증 천식, 단계: 3상, 금액: 해당 없음  \n[중요도] 성공적인 결과는 중증 천식 치료에 대한 새로운 옵션을 제공할 수 있어 시장성에 중요한 영향을 미침  \n[국내관련성] 국내 비상장사인 제넥신과 같은 천식 치료제 개발 기업에 긍정적 영향을 미칠 수 있음  \n[액션] Watch + 중증 천식 치료제 시장의 변화 가능성을 주의 깊게 살펴볼 필요가 있음",
+          "keywords": [
+            "ClinicalTrials.gov",
+            "ClinicalTrials",
+            "Study",
+            "Investigate",
+            "GB-0895",
+            "Adjunctive"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://clinicaltrials.gov/study/NCT07276724"
+        },
+        {
+          "id": "2026-12-09-0006",
+          "title": "[ClinicalTrials] A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004) (Phase 3, RECRUITING)",
+          "source": "ClinicalTrials.gov",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "[ClinicalTrials] A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004) (Phase 3, RECRUITING). NCT ID: NCT06345729 | Sponsor: Merck Sharp & Dohme LLC | Condition: Non-small Cell Lung…",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 칼데라시브(MK-1084)와 펨브롤리주맙(MK-3475)의 병용요법이 KRAS G12C 변이 비소세포폐암(NSCLC) 환자에서 3상 임상시험 중 — 머크 샤프 앤드 도메 LLC, 비소세포폐암, 3상, 진행 중.  \n[중요도] KRAS G12C 변이에 대한 새로운 치료 접근법으로, 성공 시 시장에서의 경쟁력을 높일 수 있는 중요한 데이터 제공 가능성 — 성공 관점.  \n[국내관련성] 국내 비상장사인 제넥신과 관련이 있으며, KRAS 변이 치료제 개발에 관심이 있는 기업들에 영향을 미칠 수 있음.  \n[액션] Watch — KRAS G12C 변이에 대한 임상 결과가 향후 국내 개발에 중요한 참고자료가",
+          "keywords": [
+            "ClinicalTrials.gov",
+            "ClinicalTrials",
+            "Study",
+            "Calderasib",
+            "MK-1084",
+            "Plus"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://clinicaltrials.gov/study/NCT06345729"
+        },
+        {
+          "id": "2026-12-09-0007",
+          "title": "식약처, 의료기기 허가·심사 업무설명회 개최",
+          "source": "히트뉴스",
+          "date": "2026-12-09",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "식약처, 의료기기 허가·심사 업무설명회 개최. [히트뉴스=김동우 기자] 식품의약품안전처가 의료기기 산업계와 허가·심사 제도 개선 성과를 공유하고 최신 심사 기준을 안내하는 자리를 마련한다.식약처(처장 오유경) 소속 식품의약품안전평가원은 오는 10일 서울 중구 LW컨벤션센터에서 의료기기 민·관 간담회 및 심사 종합 업무설명회를 개최한다고 9일 밝혔다.행사는 오전 민·관 상생협력 간담회와 오후 의료기기 심사 종합 업무설명회로 나뉘어 진행된다.오전 간담회에서는 의료기기 허가·심사 소통단 '코러스메디(CHORUS-MEDE)'의 첨단·심혈영상·정형재활·구강소화 등 4개 분과 책임자들이",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 식약처가 의료기기 허가·심사 업무설명회를 개최 — 식품의약품안전처, 의료기기, 허가·심사, 구속력 없는 협약 단계, 10일 개최 예정  \n[중요도] 의료기기 산업의 규제 개선과 최신 심사 기준 안내는 시장 진입 장벽을 낮출 수 있어 중요하다 — 규제  \n[국내관련성] 국내 의료기기 기업들이 새로운 심사 기준에 따라 영향을 받을 수 있다 — 관련 기업으로는 메디톡스, 셀트리온 등이 있다.  \n[액션] Watch + 의료기기 시장의 규제 변화가 향후 투자 및 기술 개발에 미칠 영향을 주의 깊게 살펴볼 필요가 있다.",
+          "keywords": [
+            "CHORUS-MEDE"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81508"
+        },
+        {
+          "id": "2026-12-09-0008",
+          "title": "대웅제약, 요르단·레바논에 나보타 독점 유통 계약",
+          "source": "히트뉴스",
+          "date": "2026-12-09",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "대웅제약, 요르단·레바논에 나보타 독점 유통 계약. [히트뉴스=김동우 기자] 대웅제약이 요르단과 레바논으로 보툴리눔 톡신 제제 '나보타' 수출 시장을 확대한다. 대웅제약(대표 박성수·이창재)은 지난 8월 요르단 더마유스(Derma Youth), 11월 레바논 닷메드 인터내셔널(DotMed International)과 각각 나보타 독점 유통 계약을 체결했다고 9일 밝혔다.각 파트너사는 나보타의 현지 품목허가부터 수입·판매·마케팅까지 독점적으로 담당한다. 대웅제약은 양국 보건당국 품목허가 절차를 거쳐 나보타를 출시할 계획이다. 구체적인 계약금액과 기간, 공급물량은 공개되지 않았다.더마유",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 대웅제약이 요르단과 레바논에 보툴리눔 톡신 '나보타' 독점 유통 계약을 체결했다 — 대웅제약, 보툴리눔 톡신, 요르단·레바논, 구속력 없는 협약 단계, 금액 미공개  \n[중요도] 해외 시장 확대를 통한 매출 증대 가능성이 높아 기술성과 시장성에 긍정적 신호를 준다  \n[국내관련성] 국내 보툴리눔 톡신 시장의 경쟁사인 휴젤과 메디톡스에 영향을 미칠 수 있다  \n[액션] Watch / 대웅제약의 해외 진출 전략을 주의 깊게 살펴볼 필요가 있다",
+          "keywords": [
+            "Derma",
+            "Youth",
+            "DotMed",
+            "International"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81507"
+        },
+        {
+          "id": "2026-12-09-0009",
+          "title": "식약처에 던진 원희목의 쓴소리 \"규제는 권력 아닌 서비스\"",
+          "source": "히트뉴스",
+          "date": "2026-12-09",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "식약처에 던진 원희목의 쓴소리 \"규제는 권력 아닌 서비스\". 신약 하나에 운명을 내건 기업의 심정을 알고 심사해봤나?[히트뉴스=최선재 기자] 원희목 국가바이오혁신위원회 부위원장이 식품의약품안전처 직원들에게 던진 묵직한 질문이다. 규제기관이 허가 여부를 판단하는 데 그치지 않고 기업의 절실함을 이해하며 개발 과정에서 필요한 대안을 함께 찾는 조력자가 돼야 한다는 주문이다.원 부위원장은 지난달 30일 오전 11시 식품의약품안전처 다누리홀 강당에서 '바이오 현장에서 대한민국의 미래를 여는 식약처'를 주제로 강연했다.신약 개발에 오랜 시간과 비용을 투자한 기업에 식약처의 심사와 허가 판단은 사업의",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 원희목 부위원장이 식약처에 규제기관의 역할에 대한 의견을 전달했다 — 국가바이오혁신위원회, 규제 개선, 서비스 제공, 강연, 없음  \n[중요도] 규제기관의 태도가 기업의 신약 개발에 미치는 영향이 크기 때문에 중요하다 — 규제  \n[국내관련성] 국내 바이오 기업들이 규제 개선의 필요성을 느끼고 있는 상황으로, 관련 기업에 직접적인 영향을 미칠 수 있다.  \n[액션] Watch + 규제 개선 방향이 향후 바이오 산업에 미치는 영향을 지켜볼 필요가 있다.",
+          "keywords": [
+            "biotech"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81505"
+        },
+        {
+          "id": "2026-12-09-0010",
+          "title": "[주식] 한미약품 대표, 취임 9개월 만에 사임… 주가 7% 급락",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "[주식] 한미약품 대표, 취임 9개월 만에 사임… 주가 7% 급락. 오늘의 증시시장 지수KOSPI: 5,328.41 (▲2.00%)KOSDAQ: 729.53 (▲3.15%)상승 종목보로노이(+12.52%), 큐리옥스바이오시스템즈(+12.31%), 에이프릴바이오(+11.58%), 앱클론(+10.51%), 에임드바이오(+10.37%)하락 종목펩트론(-10.72%), 코오롱생명과학(-9.18%), 한미사이언스(-7.83%), 한미약품(-6.86%), 올릭스(-1.53%) 오늘의 이슈에이비엘바이오(+9.29%): ABL103, 영장류 독성시험서 간독성 없음 확인리가켐바이오(+5.66%): 김용주 창업자,",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 한미약품 대표가 취임 9개월 만에 사임하며 주가가 6.86% 급락했다.  \n[중요도] 경영진의 변화는 회사의 안정성과 투자자 신뢰에 부정적인 영향을 미칠 수 있다.  \n[국내관련성] 한미약품은 국내 상장사로, 경영진 변화가 주가에 직접적인 영향을 미칠 수 있다.  \n[액션] 리스크 체크 - 경영진 변화로 인한 불확실성을 반영해야 한다.",
+          "keywords": [
+            "KOSPI",
+            "KOSDAQ",
+            "ABL103"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81501"
+        },
+        {
+          "id": "2026-12-09-0011",
+          "title": "\"궤양성 대장염, 내시경적 관해 땐 합병증 위험 최대 70% 감소\"",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "\"궤양성 대장염, 내시경적 관해 땐 합병증 위험 최대 70% 감소\". [히트뉴스=방혜림 기자] 한국다케다제약의 '킨텔레스(성분 베돌리주맙)'가 'VERDICT' 임상연구를 통해 내시경적 관해에 도달할 경우 첫 합병증 발생 위험을 최대 70%까지 낮출 수 있다는 임상적 근거를 확보하면서 궤양성 대장염 치료에서 내시경적 관해의 중요성을 알렸다.한국다케다제약은 8일 궤양성 대장염의 치료 전략과 VERDICT 임상연구 결과를 설명하는 미디어 세션을 개최했다.연자로 나선 박상형 서울아산병원 소화기내과 교수는 \"염증성 장질환은 일반적으로 궤양성 대장염과 크론병을 지칭하며 이중 궤양성 대장염의 발병률이 약 2배",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 궤양성 대장염 치료에 대한 임상적 근거 확보 — 한국다케다제약, 베돌리주맙, 궤양성 대장염, 임상연구, 합병증 위험 최대 70% 감소.  \n[중요도] 내시경적 관해의 중요성을 입증하여 치료 전략에 영향을 미칠 수 있는 성공적인 연구 결과.  \n[국내관련성] 국내 염증성 장질환 치료 시장에서 한국다케다제약의 경쟁력 강화에 기여할 수 있음.  \n[액션] Watch + 향후 추가 연구 결과 및 시장 반응을 주의 깊게 지켜볼 필요가 있음.",
+          "keywords": [
+            "VERDICT"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81493"
+        },
+        {
+          "id": "2026-12-09-0012",
+          "title": "[숏폼] 코오롱티슈진, 美 임상 3상 연이은 실패에 하한가",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "[숏폼] 코오롱티슈진, 美 임상 3상 연이은 실패에 하한가. [히트뉴스=신가영 PD] 코오롱티슈진이 무릎 골관절염 치료제 후보물질 'TG-C'의 잇따른 미국 임상 3상 실패로 하한가를 기록했습니다. 8일 오전 10시 기준 코오롱티슈진의 주가는 전 거래일 대비 29.94% 하락한 8730원을 기록했는데요.코오롱티슈진은 7일, 미국에서 진행한 TG-C의 두 번째 임상 3상 주요 결과를 공시했습니다. 이번 임상에서는 경도에서 중등도의 무릎 골관절염 환자를 대상으로 TG-C와 위약을 투여한 뒤, 12개월 시점의 통증 완화와 관절 기능 개선 효과를 평가했는데요.분석 결과, 통증 평가 지표인 VAS는",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 코오롱티슈진의 무릎 골관절염 치료제 TG-C가 미국 임상 3상에서 연속 실패하여 하한가 기록 — 코오롱티슈진, TG-C, 무릎 골관절염, 임상 3상, 주가 8730원.  \n[중요도] 임상 실패로 인해 기술성과 시장성이 크게 저하되어 투자자 신뢰에 부정적 영향을 미침.  \n[국내관련성] 국내 상장사인 코오롱티슈진의 임상 실패는 다른 바이오 기업에도 부정적 신호로 작용할 수 있음.  \n[액션] 리스크 체크 — 임상 실패로 인한 리스크 반영 필요.",
+          "keywords": [
+            "TG-C",
+            "VAS"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81480"
+        },
+        {
+          "id": "2026-12-09-0013",
+          "title": "대웅제약, 메나리니 손잡고 '엔블로' 아프리카 시장 공략",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "대웅제약, 메나리니 손잡고 '엔블로' 아프리카 시장 공략. [히트뉴스=이은필 기자] 대웅제약의 당뇨병 치료제 '엔블로'(성분명 이나보글리플로진)가 남아프리카공화국과 튀니지에 진출하며 사하라 이남 아프리카 시장에 첫 발을 내딛는다.대웅제약은 8일 이탈리아 메나리니 그룹과 국산 36호 신약 엔블로 공급 계약을 체결했다고 밝혔다. 이에 따라 메나리니가 현지 유통과 영업·마케팅을 전담한다. 현지 인허가 절차를 거쳐 2027년 하반기 정식 출시한다는 목표다.엔블로의 수출 국가는 28개국으로 늘었다. 기존 중남미와 러시아·독립국가연합(CIS), 아세안, 중동·북아프리카(MENA)에 이어 사하라 이남",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 대웅제약, 메나리니와 '엔블로' 공급 계약 체결 — 대웅제약, 당뇨병 치료제 엔블로, 아프리카 시장 진출, 2027년 하반기 출시 목표.  \n[중요도] 시장 확장 가능성을 보여주는 사례로, 글로벌 진출 전략의 일환으로 중요하다.  \n[국내관련성] 대웅제약은 국내 상장사로, 아프리카 시장 진출이 향후 매출 성장에 기여할 수 있다.  \n[액션] Watch + 아프리카 시장에서의 성과가 향후 다른 지역 진출에 미치는 영향을 분석할 필요가 있다.",
+          "keywords": [
+            "CIS",
+            "MENA"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81481"
+        },
+        {
+          "id": "2026-12-09-0014",
+          "title": "지놈앤컴퍼니, 내달 JP모건 컨퍼런스서 '바이오텍 쇼케이스' 기업 발표",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "지놈앤컴퍼니, 내달 JP모건 컨퍼런스서 '바이오텍 쇼케이스' 기업 발표. [히트뉴스=황재선 기자] 지놈앤컴퍼니가 제45회 JP모건 헬스케어 컨퍼런스(45th Annual J.P. Morgan Healthcare Conference, 이하 JP모건 컨퍼런스)에 참가해 기술이전 논의와 기업 발표에 나선다. 이 회사는 내년 1월 JP모건 컨퍼런스에서 핵심 신규 타깃 파이프라인의 기술이전 논의를 이어가고, 같은 기간 열리는 '바이오텍 쇼케이스(Biotech Showcase)'에서 기업 발표를 진행한다고 8일 밝혔다. 내년 1월 11~14일(현지시각) 미국 샌프란시스코 웨스틴 세인트 프랜시스 호텔에서 열리는 JP",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 지놈앤컴퍼니가 JP모건 헬스케어 컨퍼런스에서 기술이전 논의 및 기업 발표를 진행한다 — 회사명: 지놈앤컴퍼니, 모달리티: 기술이전, 적응증: 신규 타깃 파이프라인, 단계: 구속력 없는 협약 단계.  \n[중요도] 기술이전 논의는 향후 파트너십 및 자금 조달에 중요한 영향을 미칠 수 있다 — 성공적인 기술이전은 시장 진입 및 성장 가능성을 높인다.  \n[국내관련성] 국내 바이오 기업 중 기술이전 및 파트너십을 모색하는 기업에 긍정적 영향을 미칠 수 있다 — 관련 기업: 삼성바이오로직스.  \n[액션] Watch + 지놈앤컴퍼니의 기술이전 논의 결과가 향후 투자 및",
+          "keywords": [
+            "Annual",
+            "Morgan",
+            "Healthcare",
+            "Conference",
+            "Biotech",
+            "Showcase"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81476"
+        },
+        {
+          "id": "2026-12-09-0015",
+          "title": "바이오벤처, 신약 하나 실패하면 끝장?… \"VC도 위험부담 함께 짊어져야\"",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "바이오벤처, 신약 하나 실패하면 끝장?… \"VC도 위험부담 함께 짊어져야\". [히트뉴스=김선경 기자] 신약개발은 성공보다 실패할 가능성이 훨씬 큰 비즈니스인데, 후보물질 하나에 기업의 운명을 걸고 그 결과까지 창업자 개인이 책임지는 구조는 과연 지속 가능한 것일까.이런 의문 속에 개별 바이오벤처와 창업자에게 집중된 위험을 분산하고, 벤처캐피탈(VC)이 투자 이후에도 경영에 참여해 기업의 생존과 자원 배분을 함께 결정하는 구조로 생태계를 바꿔야 한다는 의견이 제시됐다.김석관 과학기술정책연구원(STEPI) 선임연구위원은 4일 판교에서 열린 '한국 바이오경제 전망 세미나'에서 \"10%도 안 되는 확률이라면 제정신",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 신약개발의 높은 실패율과 VC의 경영 참여 필요성이 제기됨 — 바이오벤처, 신약개발, 실패 가능성, 구조적 변화 필요성 등 핵심 팩트만 1줄  \n[중요도] 바이오벤처의 지속 가능성과 VC의 역할 변화가 중요함 — 성공/실패/규제 중 해당 관점 1줄  \n[국내관련성] 국내 바이오벤처와 VC 생태계에 직접적인 영향이 있을 것으로 예상됨  \n[액션] 딥다이브 + 바이오벤처의 경영 참여 구조 변화에 대한 심층 분석 필요",
+          "keywords": [
+            "STEPI"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81458"
+        },
+        {
+          "id": "2026-12-09-0016",
+          "title": "온코닉, 먹는 근육보존 신약물질 'OCN-501' 악액질국제학회서 발표",
+          "source": "히트뉴스",
+          "date": "2026-12-08",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "온코닉, 먹는 근육보존 신약물질 'OCN-501' 악액질국제학회서 발표. [히트뉴스=이우진 기자] 온코닉테라퓨틱스가 미국비만학회에 이어 악액질 국제학회서 근육량과 근력을 보존하고 항암치료 지속 가능성을 높이는 연구 내용을 발표한다.온코닉테라퓨틱스는 오는 10~12일까지 미국 워싱턴 D.C.에서 열리는 제19회 국제 근감소증·악액질·근육소실 학술대회 'SCWD 2026'(International Conference on Sarcopenia, Cachexia and Wasting Disorders)'에서 근육대사 신약 후보물질 'OCN-501'의 악액질 비임상 연구 3건을 포스터로 발표한다고 8일 밝혔다.이",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 온코닉테라퓨틱스가 근육대사 신약 후보물질 'OCN-501'의 비임상 연구를 발표 — 모달리티: 경구제, 적응증: 악액질, 단계: 비임상.  \n[중요도] 신약 후보물질의 연구 발표는 향후 임상 개발 가능성을 높일 수 있어 중요하다.  \n[국내관련성] 국내 관련 기업으로는 온코닉테라퓨틱스가 있으며, 악액질 치료 분야에서 경쟁력을 갖출 수 있다.  \n[액션] Watch — OCN-501의 임상 개발 진행 상황을 지속적으로 모니터링할 필요가 있다.",
+          "keywords": [
+            "OCN-501",
+            "SCWD",
+            "International",
+            "Conference",
+            "Sarcopenia",
+            "Cachexia"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81465"
+        },
+        {
+          "id": "2026-12-09-0017",
+          "title": "FDA demands safeguards before approving Cogent drug for rare disease",
+          "source": "BioPharma Dive",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "FDA demands safeguards before approving Cogent drug for rare disease. The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%.",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] FDA가 Cogent의 희귀질환 치료제 승인 전에 간 독성 모니터링을 요구 — Cogent, 약물, 희귀질환, 승인 대기, 금액 미제공  \n[중요도] 규제 이슈로 인해 경쟁사 Sanofi의 약물이 시장에서 우위를 점할 가능성이 높아짐 — 규제  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] 리스크 체크 — 간 독성 모니터링 요구는 시장 신뢰도에 부정적 영향을 미칠 수 있음",
+          "keywords": [
+            "FDA",
+            "demands",
+            "safeguards",
+            "before",
+            "approving",
+            "Cogent"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/"
+        },
+        {
+          "id": "2026-12-09-0018",
+          "title": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+          "source": "BioPharma Dive",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "An immune drugmaker starts up to take an ‘ambitious moonshot’. Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life.",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] Epana가 AI 중심 접근법으로 면역 질환 치료제를 개발하기 시작했다 — 회사명: Epana, 모달리티: 면역 치료제, 적응증: 면역 질환, 단계: 초기 개발, 금액: 구체적 금액 미제공  \n[중요도] 성공적인 개발은 면역 질환 치료의 패러다임 전환을 가져올 수 있어 시장성에 중요한 영향을 미친다  \n[국내관련성] 국내 비상장사 중 AI 기반 치료제를 개발 중인 회사들이 영향을 받을 수 있다  \n[액션] Watch + AI 기반 치료제의 발전 동향을 지속적으로 모니터링할 필요가 있다",
+          "keywords": [
+            "immune",
+            "drugmaker",
+            "starts",
+            "take",
+            "ambitious",
+            "moonshot"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/"
+        },
+        {
+          "id": "2026-12-09-0019",
+          "title": "Jasper polishes terminated trial to plot path to FDA filing - Fierce Biotech",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "Jasper polishes terminated trial to plot path to FDA filing Fierce Biotech",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] Jasper Therapeutics가 FDA 제출을 위한 경로를 모색하기 위해 임상 시험을 종료했다 — Jasper Therapeutics, 모달리티 미제공, 적응증 미제공, 단계 종료, 금액 미제공  \n[중요도] FDA 제출을 위한 임상 시험 종료는 규제 승인 가능성에 큰 영향을 미친다 — 규제  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] 리스크 체크 — 임상 시험 종료로 인한 불확실성 반영 필요.",
+          "keywords": [
+            "biotech \"FDA approval\"",
+            "Jasper",
+            "polishes",
+            "terminated",
+            "trial",
+            "plot"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlJIQldHaUFUU2NXVjFia0NZNkxTTW5RdElZLU1zUE83bGRZTVBFWWt1VjB2ZXgyVG02RkZwVmJ6Z1hCMDZOYXVOR3JreWhYbXA4VFNpbWdDNWJ6T1RUcEVJRG1NdjJqQ09hOTlreXNHdEVJb19RLXRNN0FoeU9wWkVtU3VSSXp0Zlo4Njk2S1JjZ1pUbXc?oc=5"
+        },
+        {
+          "id": "2026-12-09-0020",
+          "title": "Biotech Companies Race to Submit FDA Applications for Psilocybin-based Treatment Candidate - Labroots",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "Biotech Companies Race to Submit FDA Applications for Psilocybin-based Treatment Candidate Labroots",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] FDA에 Psilocybin 기반 치료 후보에 대한 신청이 진행 중 — 여러 바이오텍 회사들, 모달리티: Psilocybin, 적응증: 정신 건강, 단계: 신청 중, 금액 미제공  \n[중요도] 성공적인 승인 여부가 시장 진입과 경쟁력에 큰 영향을 미칠 수 있음  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] Watch - Psilocybin 치료제의 규제 동향을 지속적으로 모니터링할 필요가 있음",
+          "keywords": [
+            "biotech \"FDA approval\"",
+            "Biotech",
+            "Companies",
+            "Race",
+            "Submit",
+            "FDA"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYTJQTmFodUNETmlqUW5DNTF5S0p4SzZYNkM3YnZadEc5d1pua3NMbk9kcnRaZGpOWVRIR0lOWkR6YldPUE50c0VWSDFmSVB4OG1qWHVjVzlYSjdnYWNJSThnSlZFYW43QldmYUZObFpzLVV2S1ZURlBUUXpZWEtHcU9UTFV5ajBCQ1VBc05SRWpnUnZ1YmdqeDhEcFNHZ2hiZUtnYVg3cTN2YUlqY3lYM1BrUEF2UHREUXY4aHJsdHZBWWctck9YSEIzenVmdXRFYVhrT3o4V0FVbzZvOEk00gHfAUFVX3lxTFBhMlBOYWh1Q0ROaWpRbkM1MXlLSnhLNlg2Qzdidlp0Rzl3Wm5rc0xuT2RydFpkak5ZVEhHSU5aRHpiV09QTnRzRVZIMWZJUHg4bWpYdWNXOVhKN2dhY0lJOGdKVkVhbjdCV2ZhRk5sWnMtVXZLVlRGUFRRellYS0dxT1RMVXlqMEJDVUFzTlJFamdSdnViZ2p4OERwU0dnaGJlS2dhWDdxM3ZhSWpjeVgzUGtQQXZQdERRdjhocmx0dkFZZy1yT1hIQjN6dWZ1dEVhWGtPejhXQVVvNm84STQ?oc=5"
+        },
+        {
+          "id": "2026-12-09-0021",
+          "title": "From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease - Cureus",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "modality",
+          "eventType": "clinical",
+          "summary": "From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease Cureus",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 임상 시험 분석 발표 — Pompe 병에 대한 효소 대체 요법에서 유전자 요법으로의 전환을 다룬 연구, 구체적인 금액 없음.  \n[중요도] 유전자 요법의 발전이 Pompe 병 치료의 새로운 가능성을 제시하며 시장의 관심을 끌 수 있음.  \n[국내관련성] 국내 관련 기업으로는 유전자 치료제를 개발 중인 기업들이 있으며, 기술특례 후보로 주목받을 수 있음.  \n[액션] Watch + 유전자 요법의 발전 동향을 지속적으로 모니터링할 필요가 있음.",
+          "keywords": [
+            "gene therapy",
+            "From",
+            "Enzyme",
+            "Replacement",
+            "Therapy",
+            "Gene"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5"
+        },
+        {
+          "id": "2026-12-09-0022",
+          "title": "First local pediatric patient receives gene therapy for severe sickle cell disease - WOAI",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "modality",
+          "eventType": "clinical",
+          "summary": "First local pediatric patient receives gene therapy for severe sickle cell disease WOAI",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 첫 번째 소아 환자가 중증 겸상적혈구병에 대한 유전자 치료를 받았다 — 글로벌 사례, 모달리티: 유전자 치료, 적응증: 중증 겸상적혈구병, 단계: 임상, 금액: 해당 없음  \n[중요도] 유전자 치료의 성공적인 적용 사례로, 향후 시장 확대 가능성을 시사한다 — 성공  \n[국내관련성] 국내 관련 기업으로는 유전자 치료 연구를 진행 중인 회사들이 있으며, 관련 기술 특례 후보가 있을 수 있다.  \n[액션] Watch + 유전자 치료 분야의 발전 동향을 지속적으로 모니터링할 필요가 있다.",
+          "keywords": [
+            "gene therapy",
+            "First",
+            "local",
+            "pediatric",
+            "patient",
+            "receives"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxHZGtmU2x4UHdrSjNpY29NYTVxZ1MwdjdDanN6QWVBcXpBa253WmwwaDRhRFFJLXdpWHB2QUxtN1dCSUxFeXhBLVhGczRGVWl3cUY0amY2WGtsRGxiYU1RemxNVGlWbkxmWUJrNTJpOHBoT1V4R2VoMGdEQlU4R1lmcWlOYmthWWhPN1pSUVpmTHFYZ0p1b01EMVEzbVNqN0FBM2pjYzc0VVJ4aC1yNjZNNVdpWXZzUVd1NjhR?oc=5"
+        },
+        {
+          "id": "2026-12-09-0023",
+          "title": "Investigators Pinpoint Cause of Edema in Capsida Gene Therapy Trial Death - GenomeWeb",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "Investigators Pinpoint Cause of Edema in Capsida Gene Therapy Trial Death GenomeWeb",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] Capsida의 유전자 치료 임상시험에서 사망 원인으로 부종이 확인됨 — Capsida, 유전자 치료, 부종, 임상시험, 금액 미제공  \n[중요도] 임상시험에서의 사망 사건은 안전성 문제를 제기하며 규제 승인에 부정적인 영향을 미칠 수 있음  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] 리스크 체크 — 안전성 이슈로 인해 향후 투자 및 개발에 대한 리스크 반영 필요.",
+          "keywords": [
+            "gene therapy",
+            "Investigators",
+            "Pinpoint",
+            "Cause",
+            "Edema",
+            "Capsida"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEJUTkJUdmxxZkIydWtmNG1EaXk5ZDBlU1Vfak5vUEhmSkhNakUxMndUNVFsY3lTUzdjRVNWclpzbTJ4VnRtYnc4VksyS1Rwby1jNm8yanNpZXJQLXc3ZkEzdHNXbWwxd3JKVnZoLWFWOWN4dDFqQm9aYnZsN19RaGNNNUtwdEpKbTkwdnQzd1N2Ql9MbFhGcUlJRnlIX2xGblF0TWpPbi1NUmFuOWpVb3BYcENFM1JRNzhtYg?oc=5"
+        },
+        {
+          "id": "2026-12-09-0024",
+          "title": "MafG drives sorafenib resistance in HCC by suppressing ferroptosis via GPX4 upregulation - Nature",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "paper",
+          "eventType": "publication",
+          "summary": "MafG drives sorafenib resistance in HCC by suppressing ferroptosis via GPX4 upregulation Nature",
+          "significance": "학술·공개 데이터는 장기 기술·안전성 논쟁에 쓰이므로 규제 당국 코멘트와의 연계 여부를 추적할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] MafG가 GPX4의 상향 조절을 통해 HCC에서 소라페닙 저항성을 유도하는 연구 결과 발표 — Nature에서 발표된 연구, HCC, 소라페닙 저항성 관련.  \n[중요도] 이 연구는 HCC 치료에서 소라페닙 저항성을 이해하는 데 중요한 기초 데이터를 제공한다 — 성공적인 치료 전략 개발에 기여할 수 있는 가능성.  \n[국내관련성] 국내 HCC 치료제 개발 기업들, 특히 소라페닙 관련 연구를 진행하는 회사들에 영향 미칠 수 있음.  \n[액션] 딥다이브 — HCC 치료제 개발에 대한 새로운 통찰력을 제공하므로 심층 분석이 필요하다.",
+          "keywords": [
+            "gene therapy",
+            "MafG",
+            "drives",
+            "sorafenib",
+            "resistance",
+            "HCC"
+          ],
+          "importanceScore": 7,
+          "investorRelevanceScore": 7,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ybVFBQ1NOWFNSZG9rdjhoODNoaW1LT1I4ZUJFUWdQTkx5SVNfV3dKWVpfb21KNnZwWU5YWHZnX2M3SDRnd0ZTR21fandtaVVtN2pxY1V6b2FwX0VkUFI4?oc=5"
+        },
+        {
+          "id": "2026-12-09-0025",
+          "title": "Matrix metalloproteinase-9 in breast cancer: molecular mechanisms and emerging therapeutic strategies - Nature",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "paper",
+          "eventType": "publication",
+          "summary": "Matrix metalloproteinase-9 in breast cancer: molecular mechanisms and emerging therapeutic strategies Nature",
+          "significance": "학술·공개 데이터는 장기 기술·안전성 논쟁에 쓰이므로 규제 당국 코멘트와의 연계 여부를 추적할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] 연구 결과 발표 — Matrix metalloproteinase-9, 유방암, 기전 및 치료 전략, 논문 발표.  \n[중요도] 유방암 치료에 대한 새로운 기전 이해 및 치료 전략 개발에 중요한 정보 제공.  \n[국내관련성] 국내 유방암 치료제 개발 기업 및 연구기관에 영향 가능성.  \n[액션] Wiki반영 - 최신 연구 결과를 반영하여 관련 정보를 업데이트할 필요가 있음.",
+          "keywords": [
+            "gene therapy",
+            "Matrix",
+            "metalloproteinase-9",
+            "breast",
+            "cancer",
+            "molecular"
+          ],
+          "importanceScore": 7,
+          "investorRelevanceScore": 7,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKZHVFTnBOUjdJaUYwTTE1VXVYZnVIVHU1T2R0VGZlSG9ma1kzbjQ3RGw2TGp1UEJFdU4wQUJ5RmlZRnBZN0FCVDRhY05EX2VLN0dmNjJOUkZFbEE2Yl9N?oc=5"
+        }
+      ]
+    },
+    {
       "reportDate": "2026-12-08",
       "title": "2026-12-08 바이오 투자 인텔리전스",
       "executiveHighlights": [
@@ -47218,614 +47838,6 @@
           "investorRelevanceScore": 7,
           "koreaRelevanceScore": 4,
           "url": "https://www.fiercepharma.com/pharma/draft-guidance-uk-cost-arbiter-nice-rebuffs-gileads-twice-year-prep-med-national-coverage"
-        }
-      ]
-    },
-    {
-      "reportDate": "2026-09-10",
-      "title": "2026-09-10 바이오 투자 인텔리전스",
-      "executiveHighlights": [
-        {
-          "rank": 1,
-          "itemId": "2026-09-10-0001",
-          "headline": "Beeline flies into phase 3 as oral lupus drug soars past placebo",
-          "investmentTakeaway": "[이벤트] Beeline Medicines의 경구용 루푸스 치료제 afimetoran이 2상 임상에서 주요 평가변수를 달성하여 3상으로 진입 — 회사명: Beeline Medicines, 모달리티: 경구제, 적응증: 루푸스, 단계: 3상.  \n[중요도] 성공적인 임상 결과는 루푸스 치료제 시장에서의 경쟁력을 높이고 투자 유치에 긍정적인 신호를 제공할 수 있다.  \n[국내관련성] 국내 비상장·상장사·기술특례 후보 중 루푸스 관련 연구개발을 하는 기업에 긍정적인 영향을 미칠 수 있다.  \n[액션] Watch + 루푸스 치료제 시장의 동향과 Beeline의 진행 상황을 지속적으로 모니터링할 필요가 있다."
-        },
-        {
-          "rank": 2,
-          "itemId": "2026-09-10-0002",
-          "headline": "Ocugen doses first patient in phase 3 GA gene therapy trial",
-          "investmentTakeaway": "[이벤트] Ocugen이 3상 GA 유전자 치료 임상시험에서 첫 환자에게 투여했다 — Ocugen, 유전자 치료, 황반변성, 3상, 금액 미제공  \n[중요도] 성공적인 임상 진행은 유전자 치료 분야에서의 시장성 및 기술적 신뢰성을 높일 수 있다 — 성공  \n[국내관련성] 국내 비상장사인 제넥신이 유사한 유전자 치료 연구를 진행 중이다  \n[액션] Watch + 유전자 치료 분야의 발전 동향을 주의 깊게 살펴볼 필요가 있다"
-        },
-        {
-          "rank": 3,
-          "itemId": "2026-09-10-0003",
-          "headline": "IRD: OPGX-BEST1 gene therapy showed robust safety and efficacy, supporting phase III advancement",
-          "investmentTakeaway": "[이벤트] OPGX-BEST1 유전자 치료가 안전성과 효능을 입증하여 3상 임상으로의 진전을 지원 — IRD, 유전자 치료, 안과 질환, 3상, 금액 미제공  \n[중요도] 성공적인 임상 결과는 향후 상용화 가능성을 높여 투자자들의 관심을 끌 수 있음  \n[국내관련성] 국내 관련 기업으로는 유전자 치료를 연구하는 바이오 기업들이 있으며, 관련 기술을 보유한 상장사들이 영향을 받을 수 있음  \n[액션] Watch + 향후 3상 임상 결과에 따라 시장 반응이 달라질 수 있어 관심 필요"
-        },
-        {
-          "rank": 4,
-          "itemId": "2026-09-10-0004",
-          "headline": "NodThera, a decade-old NLRP3 player, plans Phase 3 and a rebrand",
-          "investmentTakeaway": "[이벤트] NodThera가 NLRP3 타겟 치료제의 3상 임상을 계획하고 브랜드 리뉴얼을 진행한다 — NodThera, NLRP3, 염증성 질환, 3상, 금액 미제공.  \n[중요도] 성공적인 3상 임상은 NLRP3 타겟 치료제의 시장성을 높일 수 있어 중요하다.  \n[국내관련성] 국내 관련 기업으로는 NLRP3 관련 연구를 진행 중인 제약사들이 있을 수 있다.  \n[액션] Watch + NLRP3 관련 시장 동향과 NodThera의 임상 결과를 주의 깊게 살펴볼 필요가 있다."
-        },
-        {
-          "rank": 5,
-          "itemId": "2026-09-10-0007",
-          "headline": "ADHD·우울장애 등 디지털치료기기 임상 심사 기준 구체화",
-          "investmentTakeaway": "[이벤트] 디지털치료기기 임상시험계획서 작성 가이드라인 개정 — 식품의약품안전평가원, 모달리티: 디지털치료기기, 적응증: ADHD 등 7개, 단계: 가이드라인 개정.  \n[중요도] 디지털치료기기의 임상시험 설계 기준이 구체화되어 시장 진입 장벽이 낮아질 가능성이 크다.  \n[국내관련성] 국내 디지털치료기기 개발 기업들이 새로운 가이드라인을 활용하여 임상시험을 진행할 수 있는 기회가 생겼다.  \n[액션] Watch + 디지털치료기기 시장의 발전과 관련된 규제 변화에 주목할 필요가 있다."
-        }
-      ],
-      "summaryLines": [
-        "[이벤트] Beeline Medicines의 경구용 루푸스 치료제 afimetoran이 2상 임상에서 주요 평가변수를 달성하여 3상으로 진입 — 회사명: Beeline Medicines, 모달리티: 경구제, 적응증: 루푸스, 단계: 3상.  \n[중요도] 성공적인 임상 결과는 루푸스 치료제 시장에서의 경쟁력을 높이고 투자 유치에 긍정적인 신호를 제공할 수 있다.  \n[국내관련성] 국내 비상장·상장사·기술특례 후보 중 루푸스 관련 연구개발을 하는 기업에 긍정적인 영향을 미칠 수 있다.  \n[액션] Watch + 루푸스 치료제 시장의 동향과 Beeline의 진행 상황을 지속적으로 모니터링할 필요가 있다.",
-        "[이벤트] Ocugen이 3상 GA 유전자 치료 임상시험에서 첫 환자에게 투여했다 — Ocugen, 유전자 치료, 황반변성, 3상, 금액 미제공  \n[중요도] 성공적인 임상 진행은 유전자 치료 분야에서의 시장성 및 기술적 신뢰성을 높일 수 있다 — 성공  \n[국내관련성] 국내 비상장사인 제넥신이 유사한 유전자 치료 연구를 진행 중이다  \n[액션] Watch + 유전자 치료 분야의 발전 동향을 주의 깊게 살펴볼 필요가 있다",
-        "[이벤트] OPGX-BEST1 유전자 치료가 안전성과 효능을 입증하여 3상 임상으로의 진전을 지원 — IRD, 유전자 치료, 안과 질환, 3상, 금액 미제공  \n[중요도] 성공적인 임상 결과는 향후 상용화 가능성을 높여 투자자들의 관심을 끌 수 있음  \n[국내관련성] 국내 관련 기업으로는 유전자 치료를 연구하는 바이오 기업들이 있으며, 관련 기술을 보유한 상장사들이 영향을 받을 수 있음  \n[액션] Watch + 향후 3상 임상 결과에 따라 시장 반응이 달라질 수 있어 관심 필요",
-        "[이벤트] NodThera가 NLRP3 타겟 치료제의 3상 임상을 계획하고 브랜드 리뉴얼을 진행한다 — NodThera, NLRP3, 염증성 질환, 3상, 금액 미제공.  \n[중요도] 성공적인 3상 임상은 NLRP3 타겟 치료제의 시장성을 높일 수 있어 중요하다.  \n[국내관련성] 국내 관련 기업으로는 NLRP3 관련 연구를 진행 중인 제약사들이 있을 수 있다.  \n[액션] Watch + NLRP3 관련 시장 동향과 NodThera의 임상 결과를 주의 깊게 살펴볼 필요가 있다.",
-        "[이벤트] 디지털치료기기 임상시험계획서 작성 가이드라인 개정 — 식품의약품안전평가원, 모달리티: 디지털치료기기, 적응증: ADHD 등 7개, 단계: 가이드라인 개정.  \n[중요도] 디지털치료기기의 임상시험 설계 기준이 구체화되어 시장 진입 장벽이 낮아질 가능성이 크다.  \n[국내관련성] 국내 디지털치료기기 개발 기업들이 새로운 가이드라인을 활용하여 임상시험을 진행할 수 있는 기회가 생겼다.  \n[액션] Watch + 디지털치료기기 시장의 발전과 관련된 규제 변화에 주목할 필요가 있다."
-      ],
-      "sections": [
-        "domestic",
-        "global",
-        "regulatory",
-        "modality",
-        "general"
-      ],
-      "items": [
-        {
-          "id": "2026-09-10-0001",
-          "title": "Beeline flies into phase 3 as oral lupus drug soars past placebo",
-          "source": "Fierce Biotech",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "general",
-          "eventType": "clinical",
-          "summary": "Beeline은 경구용 루푸스 약물이 위약을 뛰어넘어 3상 단계에 진입했습니다. Beeline Medicines의 아피메토란(afimetoran)에 대한 2상 시험이 1차 종점에 도달하여 생명공학이 두 가지 형태의 루푸스의 중추적인 개발에 집중할 수 있게 되었습니다.",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] Beeline Medicines의 경구용 루푸스 치료제 afimetoran이 2상 임상에서 주요 평가변수를 달성하여 3상으로 진입 — 회사명: Beeline Medicines, 모달리티: 경구제, 적응증: 루푸스, 단계: 3상.  \n[중요도] 성공적인 임상 결과는 루푸스 치료제 시장에서의 경쟁력을 높이고 투자 유치에 긍정적인 신호를 제공할 수 있다.  \n[국내관련성] 국내 비상장·상장사·기술특례 후보 중 루푸스 관련 연구개발을 하는 기업에 긍정적인 영향을 미칠 수 있다.  \n[액션] Watch + 루푸스 치료제 시장의 동향과 Beeline의 진행 상황을 지속적으로 모니터링할 필요가 있다.",
-          "keywords": [
-            "Beeline",
-            "flies",
-            "into",
-            "phase",
-            "oral",
-            "lupus"
-          ],
-          "importanceScore": 9,
-          "investorRelevanceScore": 9,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercebiotech.com/biotech/beeline-flies-phase-3-oral-lupus-drug-soars-past-placebo"
-        },
-        {
-          "id": "2026-09-10-0002",
-          "title": "Ocugen doses first patient in phase 3 GA gene therapy trial - Glance by Eyes On Eyecare",
-          "source": "Google News",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "modality",
-          "eventType": "clinical",
-          "summary": "Ocugen, 3상 GA 유전자 치료 시험에서 첫 번째 환자에게 투여 Glance by Eyes On Eyecare",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] Ocugen이 3상 GA 유전자 치료 임상시험에서 첫 환자에게 투여했다 — Ocugen, 유전자 치료, 황반변성, 3상, 금액 미제공  \n[중요도] 성공적인 임상 진행은 유전자 치료 분야에서의 시장성 및 기술적 신뢰성을 높일 수 있다 — 성공  \n[국내관련성] 국내 비상장사인 제넥신이 유사한 유전자 치료 연구를 진행 중이다  \n[액션] Watch + 유전자 치료 분야의 발전 동향을 주의 깊게 살펴볼 필요가 있다",
-          "keywords": [
-            "gene therapy",
-            "Ocugen",
-            "doses",
-            "first",
-            "patient",
-            "phase"
-          ],
-          "importanceScore": 9,
-          "investorRelevanceScore": 9,
-          "koreaRelevanceScore": 4,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmFJd3FzbVFORXd3dXR4TW1WQ0UxRi10VWg2T3RXSzlrLUxKVUlhcWR6ZnlNVEN1MDhXeVk4ckR2cEJIWVZUWDc4X3luRkNZS1RpUVBGbElfamtUaUU0YUVlY2VjcFE0a2dPdFhXMkZhbGJna1NVR0JDRVFOTktiLUo4VE42Q0RNZTJrelhETGdBdG9FNTZGQzExNUxLaEJOTFBHUU1HYktIUFRDOU0tcXJR?oc=5"
-        },
-        {
-          "id": "2026-09-10-0003",
-          "title": "IRD: OPGX-BEST1 gene therapy showed robust safety and efficacy, supporting phase III advancement - TradingView",
-          "source": "Google News",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "modality",
-          "eventType": "clinical",
-          "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] OPGX-BEST1 유전자 치료가 안전성과 효능을 입증하여 3상 임상으로의 진전을 지원 — IRD, 유전자 치료, 안과 질환, 3상, 금액 미제공  \n[중요도] 성공적인 임상 결과는 향후 상용화 가능성을 높여 투자자들의 관심을 끌 수 있음  \n[국내관련성] 국내 관련 기업으로는 유전자 치료를 연구하는 바이오 기업들이 있으며, 관련 기술을 보유한 상장사들이 영향을 받을 수 있음  \n[액션] Watch + 향후 3상 임상 결과에 따라 시장 반응이 달라질 수 있어 관심 필요",
-          "keywords": [
-            "gene therapy",
-            "IRD",
-            "OPGX-BEST1",
-            "gene",
-            "therapy",
-            "showed"
-          ],
-          "importanceScore": 9,
-          "investorRelevanceScore": 9,
-          "koreaRelevanceScore": 4,
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORmxGb0JHOWNOMWdIZGxmTXc3U203MU1aOGpLY1BxQkx4aUl3bldvRkpVVzVxa2xqRmlNc0pvVk0wTU1wYWlvaUhRQUxveElrNzFNNm1IcFR3T214d1dUTHdodFpGdUhHSmV4ZDkwaEZkRlJQQ3hDR0FwOUpxelFUSVpfR3NPTERDaS1kOGdLbjZZaUt6X1FlcDNkZ0NvTHBuWHExbGRwS0lpOVpHdjFxLTFwOVd6dlZFT0FsTWNrNUR3WUJtcnM3UGo3OWJfN2FPNDlOS1ZVYW1ubDdoaDlaRjMxX3dlVE51Y1VCZXhpVzdHaFVmYjRzekpyYlBQQWRzR2Y3YjFzVGdjM0pPMkE?oc=5"
-        },
-        {
-          "id": "2026-09-10-0004",
-          "title": "NodThera, a decade-old NLRP3 player, plans Phase 3 and a rebrand - Endpoints News",
-          "source": "Google News",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "general",
-          "eventType": "clinical",
-          "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] NodThera가 NLRP3 타겟 치료제의 3상 임상을 계획하고 브랜드 리뉴얼을 진행한다 — NodThera, NLRP3, 염증성 질환, 3상, 금액 미제공.  \n[중요도] 성공적인 3상 임상은 NLRP3 타겟 치료제의 시장성을 높일 수 있어 중요하다.  \n[국내관련성] 국내 관련 기업으로는 NLRP3 관련 연구를 진행 중인 제약사들이 있을 수 있다.  \n[액션] Watch + NLRP3 관련 시장 동향과 NodThera의 임상 결과를 주의 깊게 살펴볼 필요가 있다.",
-          "keywords": [
-            "site:endpoints.news biotech",
-            "NodThera",
-            "decade-old",
-            "NLRP3",
-            "player",
-            "plans"
-          ],
-          "importanceScore": 9,
-          "investorRelevanceScore": 9,
-          "koreaRelevanceScore": 4,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYTZkTHYySkZFZ0w5YVUxdUlvTFp6YkdVbGN0Ql9BLTNERHMwSFJfc19sVUlZVDAyeWtUNktUZ3hIbFV6aG5LVTI1Q3ZyWlRQWk5WX0Z5SDRfTXBZYzFaYlBiT29PbWNnR1k5eVJsVG1YX0ZjVTFELWktNU1UMUpNZ0VxUllaV0VWa3ZkWDl0bw?oc=5"
-        },
-        {
-          "id": "2026-09-10-0005",
-          "title": "[ClinicalTrials] A Study to Investigate the Long-term Safety and Efficacy of Belimumab in Adults With Interstitial Lung Disease (ILD) Associated With Systemic Sclerosis (SSc) and Other Connective Tissue Diseases (CTD) (BLISSconneCTD-OLE) (Phase 3, RECRUITING)",
-          "source": "ClinicalTrials.gov",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "general",
-          "eventType": "clinical",
-          "summary": "[임상시험] 전신 경화증(SSc) 및 기타 결합 조직 질환(CTD)과 관련된 간질성 폐질환(ILD)이 있는 성인을 대상으로 벨리무맙의 장기 안전성 및 유효성을 조사하기 위한 연구(BLISSconneCTD-OLE)(3상, 모집). NCT ID: NCT06716606 | 후원자: GlaxoSmithKline | 상태: 결합 조직 질환 | 단계: 3단계 |…",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] Belimumab의 장기 안전성 및 효능을 조사하는 3상 임상시험이 진행 중 — GlaxoSmithKline, 모달리티: 항체 치료제, 적응증: 결합조직질환, 단계: 3상, 상태: RECRUITING  \n[중요도] 이 연구는 결합조직질환 관련 폐 질환 치료의 효과를 평가하고 있어 시장성에 중요한 영향을 미칠 수 있다.  \n[국내관련성] 국내 비상장사인 한미약품이 유사한 모달리티의 연구를 진행 중이다.  \n[액션] Watch + 해당 연구의 결과가 향후 결합조직질환 치료 시장에 미칠 영향을 주의 깊게 살펴볼 필요가 있다.",
-          "keywords": [
-            "ClinicalTrials.gov",
-            "ClinicalTrials",
-            "Study",
-            "Investigate",
-            "the",
-            "Long-term"
-          ],
-          "importanceScore": 9,
-          "investorRelevanceScore": 9,
-          "koreaRelevanceScore": 4,
-          "url": "https://clinicaltrials.gov/study/NCT06716606"
-        },
-        {
-          "id": "2026-09-10-0006",
-          "title": "[ClinicalTrials] A Study of Zasocitinib in Adults With Psoriatic Arthritis Who Have Not Taken Biologic Medicines (Phase 3, RECRUITING)",
-          "source": "ClinicalTrials.gov",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "general",
-          "eventType": "clinical",
-          "summary": "[임상시험] 생물학적 제제를 복용하지 않은 성인 건선성 관절염 환자를 대상으로 한 자소티닙에 대한 연구(3상, 모집). NCT ID: NCT06671483 | 후원자: 다케다 | 상태: 건선성 관절염 | 단계: 3단계 | 상태: 모집 중. 건선성 관절염(PsA)은 건선 환자의 관절과 피부에 영향을 미치는 만성 염증성 질환입니다...",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] Takeda의 Zasocitinib이 생물학적 약물을 사용하지 않은 성인 건선 관절염 환자를 대상으로 하는 3상 임상시험이 진행 중이다.  \n[중요도] 성공적인 임상 결과는 PsA 치료 시장에서의 경쟁력을 높이고, Takeda의 파이프라인 가치를 증대시킬 수 있다.  \n[국내관련성] 국내 비상장사 중 PsA 치료제를 개발 중인 기업들이 영향을 받을 수 있다.  \n[액션] Watch - Zasocitinib의 임상 결과가 국내 시장에 미치는 영향을 평가할 필요가 있다.",
-          "keywords": [
-            "ClinicalTrials.gov",
-            "ClinicalTrials",
-            "Study",
-            "Zasocitinib",
-            "Adults",
-            "With"
-          ],
-          "importanceScore": 9,
-          "investorRelevanceScore": 9,
-          "koreaRelevanceScore": 4,
-          "url": "https://clinicaltrials.gov/study/NCT06671483"
-        },
-        {
-          "id": "2026-09-10-0007",
-          "title": "ADHD·우울장애 등 디지털치료기기 임상 심사 기준 구체화",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "ADHD·우울장애 등 디지털치료기기 임상 심사 기준 구체화. 식품의약품안전평가원은 10일 니코틴사용장애, 알코올사용장애, 공황장애, 우울장애, 섭식장애, 주의력결핍과잉행동장애(ADHD), 경도인지장애 등 7개 적응증에 대한 '디지털치료기기 임상시험계획서 작성 가이드라인'을 개정했다고 밝혔다. 이번 개정은 '디지털의료제품법' 시행 이후 축적된 임상시험계획서 심사 사례와 최신 국제 동향을 반영해 디지털치료기기 임상시험을 어떻게 설계할지에 대한 구체적인 기준과 예시를 보강한 것이 핵심이다.우선 유효성 평가변수를 설정할 때 과학적 근거를 바탕으로 판단할 수 있도록 관련 기준을 보완하고, 최소 임상적",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 디지털치료기기 임상시험계획서 작성 가이드라인 개정 — 식품의약품안전평가원, 모달리티: 디지털치료기기, 적응증: ADHD 등 7개, 단계: 가이드라인 개정.  \n[중요도] 디지털치료기기의 임상시험 설계 기준이 구체화되어 시장 진입 장벽이 낮아질 가능성이 크다.  \n[국내관련성] 국내 디지털치료기기 개발 기업들이 새로운 가이드라인을 활용하여 임상시험을 진행할 수 있는 기회가 생겼다.  \n[액션] Watch + 디지털치료기기 시장의 발전과 관련된 규제 변화에 주목할 필요가 있다.",
-          "keywords": [
-            "ADHD"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79034"
-        },
-        {
-          "id": "2026-09-10-0008",
-          "title": "\"만들었는데 팔 곳이 없다\"… 제약사 허가 전 생산분 91억 폐기",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "\"만들었는데 팔 곳이 없다\"… 제약사 허가 전 생산분 91억 폐기. 허가를 앞두고 미리 생산한 의약품이 정작 시장에 나오지 못한 채 폐기되면서 제약업계의 손실이 수십억원에 달하는 것으로 추산됐다. 업계에서는 분석 대상에 포함되지 않은 캡슐제와 주사제 등 다른 제형까지 범위를 넓힐 경우 허가 전 생산분으로 인한 손실 규모가 더욱 커질 수 있다는 전망이 나온다.히트뉴스가 올해 상반기 매출 5000억원 이상인 상위 제약사 8곳을 대상으로 2025년 허가 의약품의 허가 전 생산분을 분석한 결과, 7개 제약사에서 약 91억원의 손실이 발생한 것으로 추산됐다.이번 분석은 2025년 허가 의약품 가운데 급여 전",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 허가 전 생산분으로 인한 손실 발생 — 7개 제약사, 의약품, 허가 전 생산분, 91억원 손실 추산  \n[중요도] 제약사들의 생산 계획과 재무 건전성에 부정적 영향을 미칠 수 있음 — 실패  \n[국내관련성] 국내 제약사들이 허가 전 생산에 따른 손실을 겪고 있어, 관련 기업들에 영향을 미칠 수 있음  \n[액션] 리스크 체크 — 허가 전 생산으로 인한 손실이 지속될 경우, 투자 리스크가 증가할 수 있음",
-          "keywords": [
-            "biotech"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79030"
-        },
-        {
-          "id": "2026-09-10-0009",
-          "title": "화이자, mRNA 기반 인비보 CAR-T 찾나… \"스타트업 물색 중\"",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "modality",
-          "eventType": "general",
-          "summary": "화이자, mRNA 기반 인비보 CAR-T 찾나… \"스타트업 물색 중\". 화이자가 한국 바이오 기업과 파트너십 확대에 나섰다. 관심 분야도 구체적이다. 암과 비만 등 주요 치료 영역은 물론 메신저리보핵산(mRNA) 기반 생체 내(in vivo) CAR-T 같은 새로운 기술에도 파트너링 기회를 열어두고 있다. 새로운 작용기전이나 표적을 가졌다면 전임상 단계라도 평가를 시작할 수 있다는 입장이다.알버트 렌 화이자 월드와이드사업부 부사장은 9일 서울에서 열린 '글로벌오픈이노베이션위크'에서 \"한국 바이오 기업과 파트너십 기회를 적극적으로 찾고 있다\"고 밝히며 \"행사 기간동안 직접 한국 기업들과 만나 협력 가능성",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 화이자가 한국 바이오 기업과 mRNA 기반 인비보 CAR-T 기술에 대한 파트너십을 모색 중이다 — 화이자, mRNA, CAR-T, 전임상, 구체적 금액 미제공.  \n[중요도] 새로운 기술에 대한 파트너십 확대는 화이자의 연구개발 방향과 시장 경쟁력을 강화할 수 있는 중요한 신호다.  \n[국내관련성] 국내 바이오 기업 중 mRNA 기술을 보유한 회사들이 해당 파트너십의 주요 후보가 될 수 있다.  \n[액션] Watch + 한국 바이오 기업의 mRNA 기술 개발 동향을 주의 깊게 살펴볼 필요가 있다.",
-          "keywords": [
-            "mRNA",
-            "CAR-T",
-            "vivo"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79025"
-        },
-        {
-          "id": "2026-09-10-0010",
-          "title": "링크드바이오, 제이파트너스와 BD·PR 파트너십…사업개발 역량 강화",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "링크드바이오, 제이파트너스와 BD·PR 파트너십…사업개발 역량 강화. 신약개발 프로젝트 매니지먼트(PM) 기업 링크드바이오가 제이파트너스와 사업개발·홍보(BD·PR) 파트너십을 맺고 외부 파트너링 확대에 나선다.링크드바이오는 제이파트너스와 BD·PR 분야 협력을 위한 파트너십을 체결했다고 8일 밝혔다. 이에 맞춰 사업개발과 홍보를 전담하는 BD·PR 본부를 신설하고 장찬영 제이파트너스 대표 컨설턴트를 본부장으로 선임했다.이번 협력의 핵심은 링크드바이오가 축적한 신약개발 및 인허가 프로젝트 수행 경험을 체계화해 신규 사업 기회로 연결하는 것이다. 기존 고객의 재의뢰를 중심으로 형성돼 온 수주 구조에서",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 링크드바이오가 제이파트너스와 BD·PR 파트너십을 체결 — 링크드바이오, 사업개발 및 홍보, 구속력 없는 협약 단계.  \n[중요도] 외부 파트너링 확대를 통해 사업개발 역량을 강화하는 것이 중요하다 — 성공적인 파트너십 구축 관점.  \n[국내관련성] 국내 신약개발 기업 및 관련 스타트업들이 협력 모델을 참고할 수 있다.  \n[액션] Watch + 링크드바이오의 사업개발 전략 변화와 시장 반응을 주목할 필요가 있다.",
-          "keywords": [
-            "biotech"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=78985"
-        },
-        {
-          "id": "2026-09-10-0011",
-          "title": "[주식] 국내 신약 44호 허가됐는데...지엘팜텍 14%↓",
-          "source": "히트뉴스",
-          "date": "2026-09-09",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "[주식] 국내 신약 44호 허가됐는데...지엘팜텍 14%↓. 오늘의 증시시장 지수KOSPI: 7,051.64 (▲1.40%)KOSDAQ: 830.37 (▲2.28%)상승 종목페니트리움바이오(+29.95%), 삼일제약(+12.56%), 지씨지놈(+9.45%), 툴젠(+5.33%), 티움바이오(+5.04%)하락 종목지투지바이오(-6.04%), 바이오니아(-5.50%), 코스맥스비티아이(-5.39%), 제테마(-4.73%), 지엘팜텍(-13.67%) 오늘의 이슈삼성바이오로직스(+0.83%): 임단협 '22일 데드라인'… 44개 단협 다시 본다올릭스(+0.10%): 탈모치료제 'OLX104C' 2a",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 지엘팜텍 주가가 14% 하락 — 지엘팜텍, 신약 허가 후 주가 반응, 하락폭 14% 기록.  \n[중요도] 시장의 신약 허가 소식에도 불구하고 주가 하락은 투자자 신뢰도 저하를 시사 — 실패.  \n[국내관련성] 국내 바이오 기업의 신약 허가 소식에도 불구하고 지엘팜텍의 주가는 부정적 영향을 받음.  \n[액션] 리스크 체크 — 주가 하락의 원인 분석 필요.",
-          "keywords": [
-            "KOSPI",
-            "KOSDAQ",
-            "OLX104C"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79026"
-        },
-        {
-          "id": "2026-09-10-0012",
-          "title": "[영상] 지엘팜텍·아주약품 신약 허가... 내년 하반기 출시 목표",
-          "source": "히트뉴스",
-          "date": "2026-09-09",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "[영상] 지엘팜텍·아주약품 신약 허가... 내년 하반기 출시 목표. 8일 식약처에 따르면 지엘팜텍과 아주약품이 공동 개발한 안구건조증 치료제 '레코플라본'이 품목허가를 받았습니다.아주약품의 '라티카점안액5%'와 지엘팜텍의 '레코듀점안액5%'가 각각 허가됐으며, 이 가운데 라티카가 국내 첫 안구건조증 신약이자 국산 44호 신약에 이름을 올렸습니다.라티카는 1회 1방울씩 하루 4회 점안하는 방식으로, 성인 안구건조증 환자의 각막과 결막 상피 손상을 개선하는 데 사용됩니다.제품은 약가 협상 등을 거쳐 2027년 하반기 출시를 목표로 하고 있습니다.레코플라본은 흔히 사용하는 인공눈물처럼 부족한 눈물을 보충",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 지엘팜텍과 아주약품이 공동 개발한 안구건조증 치료제 '레코플라본'이 식약처 품목허가를 받음 — 지엘팜텍, 점안제, 안구건조증, 허가, 2027년 하반기 출시 목표.  \n[중요도] 국내 첫 안구건조증 신약으로, 시장에서의 경쟁력을 높일 수 있는 중요한 성과임.  \n[국내관련성] 국내 안구건조증 치료제 시장에 진입할 수 있는 기회를 제공하며, 관련 기업에 긍정적 영향을 미칠 수 있음.  \n[액션] Watch + 국내 신약 출시 동향을 지속적으로 모니터링할 필요가 있음.",
-          "keywords": [
-            "biotech"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79018"
-        },
-        {
-          "id": "2026-09-10-0013",
-          "title": "Tyra rolls toward pivotal bladder cancer study even as midphase data deflates stock",
-          "source": "Fierce Biotech",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "Tyra는 중간 단계 데이터가 재고를 감소시키는 동안에도 중추적인 방광암 연구를 진행합니다. Tyra Biosciences는 방광암에 대한 dabogratinib의 초기 2상 데이터를 보고하여 내년에 등록 연구를 시작할 예정입니다. 하지만 완전응답률이 목표 수준에 미치지 못하자 시판 전 거래에서 해당 바이오텍의 주가는 하락했다.",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] 타이라 바이오사이언스가 방광암 치료제 다보그라티닙의 초기 2상 데이터를 발표 — 방광암, 2상, 주식 하락.  \n[중요도] 초기 데이터가 분석가의 목표치에 미치지 못해 주가 하락, 향후 규제 승인에 부정적 신호.  \n[국내관련성] 국내 비상장사 중 방광암 치료제 개발 중인 기업에 영향 가능성.  \n[액션] 리스크 체크 — 초기 데이터 부족으로 인한 향후 임상 및 투자 리스크 반영 필요.",
-          "keywords": [
-            "Tyra",
-            "rolls",
-            "toward",
-            "pivotal",
-            "bladder",
-            "cancer"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercebiotech.com/biotech/tyra-rolls-toward-pivotal-bladder-cancer-study-even-midphase-data-deflates-stock"
-        },
-        {
-          "id": "2026-09-10-0014",
-          "title": "FDA solidifies CDER, CBER leadership posts as commissioner confirmation awaits",
-          "source": "Fierce Biotech",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "FDA는 위원 확인을 기다리는 동안 CDER, CBER 리더십 직위를 확고히 했습니다. 안정화 조치로 보건복지부(Department of Health and Human Services)는 화요일 오후 각각 CDER 및 CBER의 이사 대행으로 근무하고 있는 Michael Davis, M.D., Ph.D. 및 Karim Mikhail을 고용하여 영구적인 직위를 맡게 되었다고 발표했습니다.",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] FDA가 CDER와 CBER의 영구적인 리더십을 확정 — Michael Davis와 Karim Mikhail이 각각 CDER과 CBER의 영구 책임자로 임명됨.  \n[중요도] 규제 환경의 안정성이 바이오 제약 산업에 긍정적인 신호를 줄 수 있음.  \n[국내관련성] 국내 제약사들이 FDA 승인 절차에 영향을 받을 수 있음.  \n[액션] Watch + 규제 리더십 변화가 향후 승인 프로세스에 미치는 영향을 주의 깊게 살펴볼 필요가 있음.",
-          "keywords": [
-            "FDA",
-            "solidifies",
-            "CDER",
-            "CBER",
-            "leadership",
-            "posts"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercebiotech.com/pharma/fda-solidifies-cder-cber-leadership-posts-commissioner-confirmation-awaits"
-        },
-        {
-          "id": "2026-09-10-0015",
-          "title": "Abbott garners FDA nod for its TactiFlex catheter to treat AFib",
-          "source": "Fierce Biotech",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "Abbott는 AFib 치료를 위한 TactiFlex 카테터에 대해 FDA 승인을 받았습니다. Abbot은 환자의 심방세동을 치료할 때 의사에게 더 많은 유연성을 제공하는 최신 세대 카테터에 대해 FDA 승인을 받았습니다.",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] FDA 승인 획득 — Abbott, 카테터, 심방세동, 승인, 금액 미제공  \n[중요도] 규제 승인으로 인해 시장 진입 가능성이 높아져 기술성과 시장성에 긍정적 영향  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] Watch + 향후 시장 반응 및 경쟁사 대응 관찰 필요",
-          "keywords": [
-            "Abbott",
-            "garners",
-            "FDA",
-            "nod",
-            "for",
-            "its"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercebiotech.com/medtech/abbott-garners-fda-nod-its-tactiflex-catheter-treat-afib"
-        },
-        {
-          "id": "2026-09-10-0016",
-          "title": "Evommune gives up hope for MRGPRX2 antagonist to treat itch after latest phase 2 fail",
-          "source": "Fierce Biotech",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "general",
-          "eventType": "clinical",
-          "summary": "Evommune은 최근 2단계 실패 후 MRGPRX2 길항제가 가려움증을 치료할 것이라는 희망을 포기했습니다. Evommune의 MRGPRX2 길항제는 또 다른 2상 임상시험에 실패하여 가려움증 관련 질환에 대한 치료법을 개발하려는 생명공학의 마지막 희망을 무산시켰습니다.",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] 실패 — Evommune, MRGPRX2 길항제, 가려움증 적응증, 2상 임상 실패.  \n[중요도] 실패로 인해 해당 기술의 상용화 가능성이 사라져 시장에서의 신뢰도 하락.  \n[국내관련성] 국내 직접 관련성 낮음.  \n[액션] 리스크 체크 — 임상 실패로 인해 투자 리스크 증가.",
-          "keywords": [
-            "Evommune",
-            "gives",
-            "hope",
-            "for",
-            "MRGPRX2",
-            "antagonist"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercebiotech.com/biotech/evommune-gives-hope-mrgprx2-antagonist-treat-itch-after-second-phase-2-fail"
-        },
-        {
-          "id": "2026-09-10-0017",
-          "title": "FDA clears Bayer’s Hyrnuo in first-line lung cancer, amping up Hernexeos rivalry",
-          "source": "Fierce Pharma",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "FDA는 폐암 1차 치료에서 바이엘의 Hyrnuo를 승인하여 Hernexeos의 경쟁을 강화했습니다. 바이엘은 HER2 돌연변이 비소세포폐암 환자를 대상으로 티로신 키나아제 억제제인 ​​Hyrnuo에 대한 1차 승인을 획득했습니다. 베링거인겔하임의 경쟁사인 TKI med Hernexeos가 유사한 승인을 받은 지 약 반년 만에 승인이 나왔습니다.",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] FDA가 Bayer의 Hyrnuo를 HER2 변이 비소세포 폐암 환자에 대한 1차 치료제로 승인 — Bayer, 타이로신 키나제 억제제, HER2 변이 비소세포 폐암, 승인, 금액 미제공  \n[중요도] 경쟁 제품인 Boehringer Ingelheim의 Hernexeos와의 경쟁이 심화되며 시장 점유율에 영향을 미칠 수 있음  \n[국내관련성] 국내 비상장사인 한미약품의 비소세포 폐암 치료제 개발에 영향을 줄 수 있음  \n[액션] Watch + Hyrnuo의 시장 반응 및 Hernexeos와의 경쟁 상황을 주의 깊게 살펴볼 필요가 있음",
-          "keywords": [
-            "FDA",
-            "clears",
-            "Bayer",
-            "Hyrnuo",
-            "first-line",
-            "lung"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercepharma.com/pharma/fda-bumps-bayers-hyrnuo-first-line-treatment-her2-mutated-lung-cancer"
-        },
-        {
-          "id": "2026-09-10-0018",
-          "title": "BioMarin pads case for Voxzogo expansion as achondroplasia competition field shifts",
-          "source": "Fierce Pharma",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "연골 무형성증 경쟁 분야가 이동함에 따라 Voxzogo 확장을 위한 BioMarin 패드 케이스. 현재 3상 임상 결과가 구체화되고 최근 FDA 서류가 제출된 BioMarin은 연골 무형성증 적응증에 대한 새로운 압력에 직면하면서 왜소증 약물의 범위를 확장하기 위해 Voxzogo에 대한 확장 계획을 추진하고 있습니다.",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] BioMarin이 Voxzogo의 확장 계획을 추진 중이며, FDA에 제출된 임상 3상 승리와 관련된 규제 진행 중 — BioMarin, 약물 모달리티, 적응증: 왜소증, 단계: FDA 제출.  \n[중요도] 새로운 경쟁 압박 속에서 Voxzogo의 시장 점유율을 확보하기 위한 전략적 결정으로, 기술적 성공이 시장성에 미치는 영향이 크다.  \n[국내관련성] 국내 비상장사 중 왜소증 치료제 개발을 목표로 하는 기업들이 영향을 받을 수 있다.  \n[액션] Watch + Voxzogo의 시장 확장과 경쟁 상황을 지속적으로 모니터링할 필요가 있다.",
-          "keywords": [
-            "BioMarin",
-            "pads",
-            "case",
-            "for",
-            "Voxzogo",
-            "expansion"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.fiercepharma.com/pharma/biomarin-pads-case-voxzogo-expansion-achondroplasia-competition-field-shifts"
-        },
-        {
-          "id": "2026-09-10-0019",
-          "title": "Tyra disappoints investors with bladder cancer data",
-          "source": "BioPharma Dive",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "general",
-          "eventType": "clinical",
-          "summary": "Tyra는 방광암 데이터로 투자자들을 실망시켰습니다. 2단계 시험에서 관찰된 완화율은 월스트리트의 기대에 미치지 못했지만 일부 분석가는 회사가 후기 단계 테스트에서 더 나은 결과를 볼 것이라고 믿고 있습니다.",
-          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
-          "investmentTakeaway": "[이벤트] 임상 실패 — Tyra Biosciences, 항암제, 방광암, 2상, 구체적 금액 미제공  \n[중요도] 성공/실패 관점에서 투자자 신뢰도 하락으로 이어질 가능성 있음  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] 리스크 체크 — 향후 임상 결과에 따라 투자 판단에 영향을 미칠 수 있음",
-          "keywords": [
-            "Tyra",
-            "disappoints",
-            "investors",
-            "with",
-            "bladder",
-            "cancer"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.biopharmadive.com/news/tyra-bladder-cancer-dabogratinib-study-results/829917/"
-        },
-        {
-          "id": "2026-09-10-0020",
-          "title": "FDA gains ‘continuity’ as Mikhail, Davis named permanent CBER, CDER leaders",
-          "source": "BioPharma Dive",
-          "date": "2026-09-09",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "FDA는 Mikhail, Davis가 CBER, CDER의 영구 리더로 임명되면서 '연속성'을 얻었습니다. 한 분석가는 FDA의 최고 순위가 거의 2년 만에 교체된 후, 새로운 임명은 앞으로 더 많은 혼란에 대한 우려를 완화하는 데 도움이 될 것이라고 말했습니다.",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] FDA의 CBER 및 CDER 리더로 Mikhail과 Davis가 영구 임명됨 — FDA, 리더십 변화, 규제 안정성, 글로벌 영향력.  \n[중요도] FDA의 리더십 안정성은 제약 및 바이오 기업의 규제 승인 과정에 긍정적인 신호를 줄 수 있음.  \n[국내관련성] 국내 제약사 및 바이오 기업들이 FDA 승인에 의존하고 있어 간접적인 영향을 받을 수 있음.  \n[액션] Watch + FDA의 리더십 변화가 향후 규제 환경에 미치는 영향을 모니터링할 필요가 있음.",
-          "keywords": [
-            "FDA",
-            "gains",
-            "continuity",
-            "Mikhail",
-            "Davis",
-            "named"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://www.biopharmadive.com/news/fda-mikhail-davis-cber-cder-director-hhs/829886/"
-        },
-        {
-          "id": "2026-09-10-0021",
-          "title": "FDA approves AstraZeneca breast cancer drug - STAT",
-          "source": "Google News",
-          "date": "2026-09-08",
-          "origin": "global",
-          "section": "regulatory",
-          "eventType": "regulatory",
-          "summary": "FDA, AstraZeneca 유방암 치료제 STAT 승인",
-          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
-          "investmentTakeaway": "[이벤트] FDA가 아스트라제네카의 유방암 치료제 승인을 발표했다 — 아스트라제네카, 모달리티: 항체약물복합체, 적응증: 유방암, 단계: 승인, 금액: 해당 없음  \n[중요도] FDA 승인은 기술적 신뢰성을 높이며 시장 진입 가능성을 열어준다 — 성공  \n[국내관련성] 국내 유방암 치료제 개발 중인 회사들, 예: 한미약품, 영향을 받을 수 있다  \n[액션] Watch + 유방암 치료제 시장의 변화와 경쟁사 반응을 모니터링할 필요가 있다",
-          "keywords": [
-            "biotech \"FDA approval\"",
-            "FDA",
-            "approves",
-            "AstraZeneca",
-            "breast",
-            "cancer"
-          ],
-          "importanceScore": 8,
-          "investorRelevanceScore": 8,
-          "koreaRelevanceScore": 4,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl9FbEpkRFBJTGI3cFlwYzNRWlB6QTNucjJmMm9aVTVNanFON1VFY2JWNWYzMXZobFlkUFRyRGJ1WjdkcFdBSWlFZ1ZVQzJmUE9idzNzbE1JV3pVSnNNZEVORmxBSzUtS01oSlo5S0owd3BXMk1fd2pnSHVmUUs5T2dmZ19vUVFIM1JPdi1UQ2pRZ0NuWk0zZg?oc=5"
-        },
-        {
-          "id": "2026-09-10-0022",
-          "title": "환자·소비자단체 \"비대면진료·약 배송 함께 제도화해야\"",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "환자·소비자단체 \"비대면진료·약 배송 함께 제도화해야\". 환자·소비자단체들이 비대면진료 제도화와 함께 의약품 배송 대상도 확대해야 한다고 요구했다. 현재 일부 환자에게만 허용된 재택수령 범위를 넓히되 의약품 오남용과 배송 과정의 안전 문제는 별도의 관리기준을 마련해 대응해야 한다는 주장이다.한국소비자연맹, 한국환자단체연합회, 소비자시민모임, 한국희귀·난치성질환연합회로 구성된 의약주권 환자·소비자연대는 9일 성명을 내고 \"비대면진료와 의약품 배송을 함께 제도화해 소비자의 의료·의약품 접근권을 보장해야 한다\"고 밝혔다.연대는 비대면진료의 목적을 달성하려면 진료와 처방뿐 아니라 복약지도와 의약",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 환자·소비자단체가 비대면진료와 의약품 배송 제도화를 요구 — 한국소비자연맹, 비대면진료, 의약품 배송, 구속력 없는 협약 단계, 해당 없음  \n[중요도] 소비자의 의료 접근권 보장을 위한 정책 변화의 필요성을 시사 — 성공  \n[국내관련성] 국내 제약사 및 헬스케어 스타트업들이 영향을 받을 가능성이 있음  \n[액션] Watch + 비대면진료와 의약품 배송 제도화가 향후 시장에 미칠 영향을 주의 깊게 살펴봐야 함",
-          "keywords": [
-            "biotech"
-          ],
-          "importanceScore": 6,
-          "investorRelevanceScore": 6,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79033"
-        },
-        {
-          "id": "2026-09-10-0023",
-          "title": "\"GPCR 커플 동시 겨냥... CAR-T '부스터' 가능성을 발견했다\"",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "modality",
-          "eventType": "general",
-          "summary": "\"GPCR 커플 동시 겨냥... CAR-T '부스터' 가능성을 발견했다\". HIT 기획 GPCR, 그 비밀의 문고리를 잡은 '3인의 전사들' 신약개발을 향한 도전은 지금 이 시간도 세계 곳곳에서 치열하게 진행 중이다. 이 스토리는 GPCR 단백질을 붙잡고 13년 사투를 벌인이들의 희망 가득한 성과보고서다.① 우리 몸속 800개의 GPCR, 풀리지 않은 3가지② GPCR은 혼자 일하지 않는다, GPCR 헤테로머③ 이름도 찾지 못한 GPCR, 어떻게 약으로 만들까약을 만든다고 하면 하나의 그림이 떠오른다. 질병을 일으키는 단백질 하나가 있고, 여기에 약물이 달라붙어 기능을 막거나 조절하는 방식이다. 열쇠 하나",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] GPCR을 겨냥한 CAR-T '부스터' 가능성을 발견 — 연구팀, GPCR 모달리티, 신약개발, 단계 미상, 금액 미상  \n[중요도] GPCR 타겟팅은 신약 개발의 혁신 가능성을 제시하며, CAR-T 치료의 효과를 증대시킬 수 있는 잠재력이 있다  \n[국내관련성] 국내 바이오 기업들이 GPCR 관련 연구를 진행 중이며, 관련 기술을 보유한 상장사들이 영향을 받을 수 있다  \n[액션] 딥다이브 + GPCR과 CAR-T의 융합 가능성이 향후 신약 개발에 중요한 영향을 미칠 수 있어 심층 분석 필요",
-          "keywords": [
-            "GPCR",
-            "CAR-T",
-            "HIT"
-          ],
-          "importanceScore": 6,
-          "investorRelevanceScore": 6,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=78958"
-        },
-        {
-          "id": "2026-09-10-0024",
-          "title": "강청희 건보공단 이사장 \"재정누수 막고 건강복지플랫폼 구축\"",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "강청희 건보공단 이사장 \"재정누수 막고 건강복지플랫폼 구축\". 국민건강보험공단 강청희 이사장이 재정누수 차단과 건강복지플랫폼 구축, 인공지능(AI) 전환 등을 임기 중 핵심 과제로 추진한다. 건강보험과 장기요양보험의 지속가능성을 높이는 동시에 예방·치료·요양·돌봄을 연결하는 보험자의 역할을 강화한다는 구상이다.강청희 이사장은 9일 취임 50일을 맞아 보건전문기자단 간담을 통해 중점적으로 추진할 4대 과제로 ①재정누수 차단과 재정 안정화 ②직무 전문성 및 조직 경쟁력 강화 ③건강복지플랫폼 구축과 보장성 강화 ④AI 대전환을 제시했다.우선 건강보험 재정의 지속가능성 확보에 무게를 둔다. 건강보험",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 강청희 건보공단 이사장이 재정누수 차단과 건강복지플랫폼 구축을 핵심 과제로 추진 — 국민건강보험공단, 모달리티 없음, 적응증 없음, 단계 없음, 금액 없음  \n[중요도] 건강보험의 지속가능성을 높이고 AI 전환을 통해 서비스 개선이 기대되므로 시장성에 중요한 이슈  \n[국내관련성] 국내 건강보험 및 관련 서비스 기업들에게 긍정적인 영향을 미칠 수 있음  \n[액션] Watch + 건강복지플랫폼 구축이 향후 관련 기업에 기회가 될 수 있어 지속적인 관찰 필요",
-          "keywords": [
-            "biotech"
-          ],
-          "importanceScore": 6,
-          "investorRelevanceScore": 6,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79032"
-        },
-        {
-          "id": "2026-09-10-0025",
-          "title": "과반이지만 작은 땅, '수면사업' 내건 한독의 목표는 환자 '한 걸음'",
-          "source": "히트뉴스",
-          "date": "2026-09-10",
-          "origin": "domestic",
-          "section": "general",
-          "eventType": "general",
-          "summary": "과반이지만 작은 땅, '수면사업' 내건 한독의 목표는 환자 '한 걸음'. 한독이 디지털헬스케어 사업의 새 출발점으로 '수면'을 제시했다. 치료제 한 품목으로 지켜온 시장에 진단 및 치료의 디지털헬스케어와 모니터링 제품을 나란히 붙였다. 시장 과반을 차지하지만 확장이 쉽지 않았던 수면 분야, 더 나아가 만성질환 분야에 다리를 놓은 것인데 '환자가 접근할 수 있는 한 걸음’을 만드는 것이 과제로 보인다. 한독은 9일 저녁 서울 강남구 SJ 쿤스트할레에서 'RE:SLEEP' 미디어 세션을 열고 수면 비즈니스 전략을 공개했다. 전문의약품 및 디지털헬스케어 비즈니스를 총괄하는 김윤미 전무가 발표에 나섰고, 파트너",
-          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
-          "investmentTakeaway": "[이벤트] 한독이 디지털헬스케어 사업으로 수면 분야에 진출 — 한독, 디지털헬스케어, 수면, 구체적 금액 미제공, 전략 발표.  \n[중요도] 디지털헬스케어와 기존 치료제를 결합하여 시장 확대 가능성을 보여주므로 중요.  \n[국내관련성] 국내 수면 관련 비상장사 및 상장사들, 예를 들어 수면 관련 스타트업에 긍정적 영향 가능.  \n[액션] Watch + 디지털헬스케어 시장의 변화와 한독의 전략적 접근을 주의 깊게 살펴볼 필요가 있음.",
-          "keywords": [
-            "SLEEP"
-          ],
-          "importanceScore": 6,
-          "investorRelevanceScore": 6,
-          "koreaRelevanceScore": 8,
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=79029"
         }
       ]
     }
