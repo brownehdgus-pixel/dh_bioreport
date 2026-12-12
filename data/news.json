@@ -1,6 +1,625 @@
 {
   "reports": [
     {
+      "reportDate": "2026-12-12",
+      "title": "2026-12-12 바이오 투자 인텔리전스",
+      "executiveHighlights": [
+        {
+          "rank": 1,
+          "itemId": "2026-12-12-0001",
+          "headline": "엔허투, 조기 유방암까지 영토 확장… 로슈 아성 흔들까",
+          "investmentTakeaway": "[이벤트] FDA가 엔허투(트라스투주맙 데룩스테칸)의 조기 유방암 적응증을 승인 — 다이이찌산쿄, 항체약물접합체(ADC), 조기 유방암, 승인, 금액 미제공  \n[중요도] 기존 치료제와의 경쟁이 심화되며 시장 점유율 변화 가능성 — 성공  \n[국내관련성] 국내 제약사들이 엔허투의 적응증 확대에 영향을 받을 것으로 예상됨  \n[액션] Watch + 조기 유방암 시장에서의 경쟁 상황을 지속적으로 모니터링 필요"
+        },
+        {
+          "rank": 2,
+          "itemId": "2026-12-12-0002",
+          "headline": "Korean biotech ImageneBio pauses OX40 drug trials after FDA hold",
+          "investmentTakeaway": "[이벤트] FDA의 보류로 인해 한국 바이오 기업 ImageneBio의 OX40 약물 임상 시험이 중단되었다.  \n[중요도] 규제 문제로 인해 개발 일정이 지연되며, 시장 진입 가능성이 낮아질 수 있다.  \n[국내관련성] 국내 비상장사인 ImageneBio의 기술 개발에 직접적인 영향을 미친다.  \n[액션] 리스크 체크 - FDA의 보류는 향후 임상 진행에 큰 리스크로 작용할 수 있다."
+        },
+        {
+          "rank": 3,
+          "itemId": "2026-12-12-0003",
+          "headline": "[ClinicalTrials] A Study of Mezagitamab in Adults With Kidney Condition Called IgA Nephropathy (Phase 3, RECRUITING)",
+          "investmentTakeaway": "[이벤트] 메자기타맙의 IgA 신병증에 대한 3상 임상시험이 진행 중이다 — 회사명: Takeda, 모달리티: 항체, 적응증: IgA 신병증, 단계: 3상, 금액: 해당 없음  \n[중요도] IgA 신병증 치료제 개발의 성공 여부는 시장 내 경쟁력과 치료 옵션 확대에 중요한 영향을 미친다  \n[국내관련성] 국내 비상장사인 한미약품이 유사한 적응증을 가진 치료제를 개발 중이다  \n[액션] Watch / 임상 결과에 따라 국내 시장 반응을 체크할 필요가 있다"
+        },
+        {
+          "rank": 4,
+          "itemId": "2026-12-12-0004",
+          "headline": "위고비 맞기 전 유전자 '체크'… 엔젠바이오, 비만 시장 '노크'",
+          "investmentTakeaway": "[이벤트] 엔젠바이오가 비만치료제 관련 유전자 분석 플랫폼 '지엘핏'을 출시 — 회사명: 엔젠바이오, 모달리티: 유전자 분석, 적응증: 비만, 단계: 출시, 금액: 지난해 매출 212억4000만원  \n[중요도] 비만 시장 진출은 새로운 성장 동력 확보와 매출 다변화에 중요한 기회가 될 수 있음  \n[국내관련성] 국내 비만 치료제 및 유전자 분석 관련 기업에 긍정적 영향을 미칠 가능성 있음  \n[액션] Watch + 엔젠바이오의 비만 시장 진출이 향후 매출 성장에 미칠 영향을 주의 깊게 살펴볼 필요가 있음"
+        },
+        {
+          "rank": 5,
+          "itemId": "2026-12-12-0005",
+          "headline": "바로팜의 잇단 영토 확장... 재무 피로감 해결 어떻게?",
+          "investmentTakeaway": "[이벤트] 바로팜이 100억 원을 투입해 정우신약을 인수하기로 결정 — 회사명: 바로팜, 모달리티: 의약품 유통 및 제조, 적응증: 해당 없음, 단계: 상장 후 인수, 금액: 100억 원  \n[중요도] 재무 리스크 관리가 중요한 시점에서의 인수 결정으로 시장의 관심을 끌고 있음 — 성공적인 인수가 재무 피로감을 해소할 수 있는지 여부가 관건  \n[국내관련성] 국내 제약 및 바이오 기업 중 인수합병을 통해 사업 확장을 모색하는 기업에 영향 미칠 수 있음  \n[액션] 딥다이브 + 바로팜의 재무 리스크 관리 방안과 인수 후 전략을 분석할 필요가 있음"
+        }
+      ],
+      "summaryLines": [
+        "[이벤트] FDA가 엔허투(트라스투주맙 데룩스테칸)의 조기 유방암 적응증을 승인 — 다이이찌산쿄, 항체약물접합체(ADC), 조기 유방암, 승인, 금액 미제공  \n[중요도] 기존 치료제와의 경쟁이 심화되며 시장 점유율 변화 가능성 — 성공  \n[국내관련성] 국내 제약사들이 엔허투의 적응증 확대에 영향을 받을 것으로 예상됨  \n[액션] Watch + 조기 유방암 시장에서의 경쟁 상황을 지속적으로 모니터링 필요",
+        "[이벤트] FDA의 보류로 인해 한국 바이오 기업 ImageneBio의 OX40 약물 임상 시험이 중단되었다.  \n[중요도] 규제 문제로 인해 개발 일정이 지연되며, 시장 진입 가능성이 낮아질 수 있다.  \n[국내관련성] 국내 비상장사인 ImageneBio의 기술 개발에 직접적인 영향을 미친다.  \n[액션] 리스크 체크 - FDA의 보류는 향후 임상 진행에 큰 리스크로 작용할 수 있다.",
+        "[이벤트] 메자기타맙의 IgA 신병증에 대한 3상 임상시험이 진행 중이다 — 회사명: Takeda, 모달리티: 항체, 적응증: IgA 신병증, 단계: 3상, 금액: 해당 없음  \n[중요도] IgA 신병증 치료제 개발의 성공 여부는 시장 내 경쟁력과 치료 옵션 확대에 중요한 영향을 미친다  \n[국내관련성] 국내 비상장사인 한미약품이 유사한 적응증을 가진 치료제를 개발 중이다  \n[액션] Watch / 임상 결과에 따라 국내 시장 반응을 체크할 필요가 있다",
+        "[이벤트] 엔젠바이오가 비만치료제 관련 유전자 분석 플랫폼 '지엘핏'을 출시 — 회사명: 엔젠바이오, 모달리티: 유전자 분석, 적응증: 비만, 단계: 출시, 금액: 지난해 매출 212억4000만원  \n[중요도] 비만 시장 진출은 새로운 성장 동력 확보와 매출 다변화에 중요한 기회가 될 수 있음  \n[국내관련성] 국내 비만 치료제 및 유전자 분석 관련 기업에 긍정적 영향을 미칠 가능성 있음  \n[액션] Watch + 엔젠바이오의 비만 시장 진출이 향후 매출 성장에 미칠 영향을 주의 깊게 살펴볼 필요가 있음",
+        "[이벤트] 바로팜이 100억 원을 투입해 정우신약을 인수하기로 결정 — 회사명: 바로팜, 모달리티: 의약품 유통 및 제조, 적응증: 해당 없음, 단계: 상장 후 인수, 금액: 100억 원  \n[중요도] 재무 리스크 관리가 중요한 시점에서의 인수 결정으로 시장의 관심을 끌고 있음 — 성공적인 인수가 재무 피로감을 해소할 수 있는지 여부가 관건  \n[국내관련성] 국내 제약 및 바이오 기업 중 인수합병을 통해 사업 확장을 모색하는 기업에 영향 미칠 수 있음  \n[액션] 딥다이브 + 바로팜의 재무 리스크 관리 방안과 인수 후 전략을 분석할 필요가 있음"
+      ],
+      "sections": [
+        "domestic",
+        "global",
+        "regulatory",
+        "deal",
+        "paper",
+        "general"
+      ],
+      "items": [
+        {
+          "id": "2026-12-12-0001",
+          "title": "엔허투, 조기 유방암까지 영토 확장… 로슈 아성 흔들까",
+          "source": "히트뉴스",
+          "date": "2026-12-11",
+          "origin": "domestic",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "엔허투, 조기 유방암까지 영토 확장… 로슈 아성 흔들까. [히트뉴스=최선 기자] 다이이찌산쿄와 아스트라제네카가 공동 개발한 항체약물접합체(ADC) 엔허투(성분명 트라스투주맙 데룩스테칸)가 전이성 유방암을 넘어 조기 유방암으로 치료 영역을 넓히면서 기존 치료제와 경쟁이 불가피해졌다.미국 식품의약국(FDA)이 사람상피성장인자수용체2(HER2) 양성 조기 유방암의 수술 전·후 보조요법으로 적응증을 승인하면서 국내에서 적응증 확대도 시간 문제가 됐다. 기존 전이성 유방암 중심으로 형성됐던 엔허투의 치료 영역이 완치를 목표로 하는 조기 유방암까지 확장되는 모습이다.10일 제약업계에 따르면 다이이찌",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] FDA가 엔허투(트라스투주맙 데룩스테칸)의 조기 유방암 적응증을 승인 — 다이이찌산쿄, 항체약물접합체(ADC), 조기 유방암, 승인, 금액 미제공  \n[중요도] 기존 치료제와의 경쟁이 심화되며 시장 점유율 변화 가능성 — 성공  \n[국내관련성] 국내 제약사들이 엔허투의 적응증 확대에 영향을 받을 것으로 예상됨  \n[액션] Watch + 조기 유방암 시장에서의 경쟁 상황을 지속적으로 모니터링 필요",
+          "keywords": [
+            "ADC",
+            "FDA",
+            "HER2"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81589"
+        },
+        {
+          "id": "2026-12-12-0002",
+          "title": "Korean biotech ImageneBio pauses OX40 drug trials after FDA hold - 더파마뉴스",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "domestic",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "Korean biotech ImageneBio pauses OX40 drug trials after FDA hold 더파마뉴스",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] FDA의 보류로 인해 한국 바이오 기업 ImageneBio의 OX40 약물 임상 시험이 중단되었다.  \n[중요도] 규제 문제로 인해 개발 일정이 지연되며, 시장 진입 가능성이 낮아질 수 있다.  \n[국내관련성] 국내 비상장사인 ImageneBio의 기술 개발에 직접적인 영향을 미친다.  \n[액션] 리스크 체크 - FDA의 보류는 향후 임상 진행에 큰 리스크로 작용할 수 있다.",
+          "keywords": [
+            "Korea biotech phase 2 phase 3 clinical t",
+            "Korean",
+            "biotech",
+            "ImageneBio",
+            "pauses",
+            "OX40"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 8,
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDRTbmNHVF9TWkZORG0xeEI5SFRldDBXZXp3dnBPRGdrTkFiNzZFME1LR3phSkVkZTNfLVBidktTblgwTW14VE44ZnNiNks1RjAxRFJHNGFoRWNfTzRGTk1acVBEMUhrNjlkQkw5UE82SXhYd0Q0SWpiWllDdm5tWmw3ZXVFQnQxWEpJNk53UUx2YlFlWUVTSzYySlRKeklqRXFsQkI5dkFiOTNDSTlN?oc=5"
+        },
+        {
+          "id": "2026-12-12-0003",
+          "title": "[ClinicalTrials] A Study of Mezagitamab in Adults With Kidney Condition Called IgA Nephropathy (Phase 3, RECRUITING)",
+          "source": "ClinicalTrials.gov",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "[ClinicalTrials] A Study of Mezagitamab in Adults With Kidney Condition Called IgA Nephropathy (Phase 3, RECRUITING). NCT ID: NCT06963827 | Sponsor: Takeda | Condition: Kidney Disease | Phase: Phase 3 | Status: RECRUITING. Immunoglobulin A nephropathy (IgAN) is a kidney condition. It happens when the body's immune system creates groups of proteins (called immune…",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] 메자기타맙의 IgA 신병증에 대한 3상 임상시험이 진행 중이다 — 회사명: Takeda, 모달리티: 항체, 적응증: IgA 신병증, 단계: 3상, 금액: 해당 없음  \n[중요도] IgA 신병증 치료제 개발의 성공 여부는 시장 내 경쟁력과 치료 옵션 확대에 중요한 영향을 미친다  \n[국내관련성] 국내 비상장사인 한미약품이 유사한 적응증을 가진 치료제를 개발 중이다  \n[액션] Watch / 임상 결과에 따라 국내 시장 반응을 체크할 필요가 있다",
+          "keywords": [
+            "ClinicalTrials.gov",
+            "ClinicalTrials",
+            "Study",
+            "Mezagitamab",
+            "Adults",
+            "With"
+          ],
+          "importanceScore": 9,
+          "investorRelevanceScore": 9,
+          "koreaRelevanceScore": 4,
+          "url": "https://clinicaltrials.gov/study/NCT06963827"
+        },
+        {
+          "id": "2026-12-12-0004",
+          "title": "위고비 맞기 전 유전자 '체크'… 엔젠바이오, 비만 시장 '노크'",
+          "source": "히트뉴스",
+          "date": "2026-12-12",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "위고비 맞기 전 유전자 '체크'… 엔젠바이오, 비만 시장 '노크'. [히트뉴스=최선재 기자] 엔젠바이오가 암 정밀진단 사업에서 축적한 유전자 분석 역량을 비만치료제 분야로 확장하고 있다. 비만치료제 관련 유전자 분석 플랫폼 '지엘핏'(GLP-Fit)을 새로운 성장 동력으로 키워 매출 기반을 다변화할 수 있을지 주목된다. 11일 공시에 따르면 엔젠바이오의 지난해 매출(연결 기준)은 212억4000만원으로 전년 56억1100만원 대비 278.5% 증가했다. 이 가운데 정밀진단 사업부문 매출은 2023년 41억6700만원에서 2024년 54억8300만원, 2025년 71억400만원으로 증가했다. 같은 기",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 엔젠바이오가 비만치료제 관련 유전자 분석 플랫폼 '지엘핏'을 출시 — 회사명: 엔젠바이오, 모달리티: 유전자 분석, 적응증: 비만, 단계: 출시, 금액: 지난해 매출 212억4000만원  \n[중요도] 비만 시장 진출은 새로운 성장 동력 확보와 매출 다변화에 중요한 기회가 될 수 있음  \n[국내관련성] 국내 비만 치료제 및 유전자 분석 관련 기업에 긍정적 영향을 미칠 가능성 있음  \n[액션] Watch + 엔젠바이오의 비만 시장 진출이 향후 매출 성장에 미칠 영향을 주의 깊게 살펴볼 필요가 있음",
+          "keywords": [
+            "GLP-Fit"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81627"
+        },
+        {
+          "id": "2026-12-12-0005",
+          "title": "바로팜의 잇단 영토 확장... 재무 피로감 해결 어떻게?",
+          "source": "히트뉴스",
+          "date": "2026-12-12",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "바로팜의 잇단 영토 확장... 재무 피로감 해결 어떻게?. [히트뉴스=허승아 기자] 약국 플랫폼 바로팜이 본업인 의약품 주문 중개를 넘어 직매입 유통과 제조까지 사업 영역을 확대하는 가운데 재무 리스크를 어떻게 관리할지 관심사다. 지난달 코스닥 상장 직후 100억을 투입해 정우신약을 인수하기로 한 결정이 어떤 결과를 낳을지 시장의 시선을 모으고 있다.12일 금융감독원 전자공시시스템에 따르면 바로팜은 2023년 이후 약 3년간 유통·제조사 3곳을 인수한 데 이어 지난달 11일 상장 후 12일 만에 정우신약 인수에 나섰다. 바로팜은 회생 절차를 밟고 있는 정우신약이 제3자배정 유상증자로 발행하",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 바로팜이 100억 원을 투입해 정우신약을 인수하기로 결정 — 회사명: 바로팜, 모달리티: 의약품 유통 및 제조, 적응증: 해당 없음, 단계: 상장 후 인수, 금액: 100억 원  \n[중요도] 재무 리스크 관리가 중요한 시점에서의 인수 결정으로 시장의 관심을 끌고 있음 — 성공적인 인수가 재무 피로감을 해소할 수 있는지 여부가 관건  \n[국내관련성] 국내 제약 및 바이오 기업 중 인수합병을 통해 사업 확장을 모색하는 기업에 영향 미칠 수 있음  \n[액션] 딥다이브 + 바로팜의 재무 리스크 관리 방안과 인수 후 전략을 분석할 필요가 있음",
+          "keywords": [
+            "biotech"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81578"
+        },
+        {
+          "id": "2026-12-12-0006",
+          "title": "비만약 사후관리 논란·먹는 임신중지약 허가… 사회적 관심 고조",
+          "source": "히트뉴스",
+          "date": "2026-12-12",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "비만약 사후관리 논란·먹는 임신중지약 허가… 사회적 관심 고조. [히트뉴스=방혜림 기자] 일주일 내내 겨울비가 추적추적 내린 한 주였습니다. 차가운 날씨 속에서도 비만치료제의 사후관리와 '미프지미소정' 허가 등 사회적 관심을 끈 이슈가 이어졌습니다. 제약업계에선 약가유연계약제로 전환하는 움직임이 있었고 소염진통제 '펠루비정'이 후발 제네릭들의 공세에 타격을 입는 모습도 나타났습니다. 이 모든 소식을 한번에 전달합니다. 히트뉴스 주간브리핑 시작하겠습니다.위고비와 마운자로 등 해외 처방 비만치료제의 개인 휴대 반입이 허용된 가운데 약사법상 사후관리 체계를 적용하기 어렵다는 이유로 사후 안전관리 제도",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 비만치료제 사후관리 논란 및 '미프지미소정' 허가 — 비만치료제(위고비, 마운자로)와 임신중지약(미프지미소정) 관련, 사후관리 체계 문제 및 허가 이슈 발생.  \n[중요도] 비만치료제의 사후관리 문제는 규제 및 시장 진입에 영향을 미쳐 기술성과 시장성에 중요한 이슈.  \n[국내관련성] 국내 비상장 및 상장사 중 비만치료제 개발 기업(예: 한미약품)과 관련된 규제 변화에 영향 가능.  \n[액션] Watch + 비만치료제의 사후관리 체계 변화가 향후 시장에 미칠 영향 분석 필요.",
+          "keywords": [
+            "biotech"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81621"
+        },
+        {
+          "id": "2026-12-12-0007",
+          "title": "[HIT알공] 셀루메드, 대표이사 등 배임 혐의 고발 확인",
+          "source": "히트뉴스",
+          "date": "2026-12-11",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "[HIT알공] 셀루메드, 대표이사 등 배임 혐의 고발 확인. [히트뉴스=허승아 기자] ① 셀루메드, 대표이사 등 현직 임원 배임 혐의 고발 확인 = 서울남부지방검찰청에 대표이사 등 현직 임원에 대한 특정경제범죄가중처벌법상 배임 고발이 접수된 사실을 확인했다고 조회공시에 답변. 1개월 이내 재공시 예정.② 한스바이오메드, 정기주총서 황덕구 한스파마 대표 사내이사 선임 추진 = 28일 정기주총에 최대주주 친인척인 황덕구 한스파마 대표의 사내이사 신규 선임 안건 상정. 자본준비금 650억원을 감액해 결손금을 보전하고 이익잉여금으로 전입하는 안건도 상정.③ 코스맥스, 미국 법인에 343억원 출자전환",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 셀루메드, 대표이사 등 현직 임원 배임 혐의 고발 확인 — 셀루메드, 특정경제범죄가중처벌법상 배임 혐의로 고발됨, 재공시 예정.  \n[중요도] 성공/실패/규제/딜구조 중 해당 관점 1줄 — 배임 혐의는 기업의 신뢰도와 주가에 부정적인 영향을 미칠 수 있어 중요하다.  \n[국내관련성] 국내 비상장·상장사·기술특례 후보 중 영향받는 곳 또는 활용 가능한 comp 1줄. 없으면 \"국내 직접 관련성 낮음\" — 셀루메드의 배임 혐의는 국내 바이오 기업 전반에 부정적 신호를 줄 수 있다.  \n[액션] Watch / Wiki반영 / 딥다이",
+          "keywords": [
+            "HIT"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81636"
+        },
+        {
+          "id": "2026-12-12-0008",
+          "title": "\"심혈관질환 위험 클수록 LDL-C 적극 관리\"… 한미 '로수젯' 주목",
+          "source": "히트뉴스",
+          "date": "2026-12-11",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "\"심혈관질환 위험 클수록 LDL-C 적극 관리\"… 한미 '로수젯' 주목. [히트뉴스=이은필 기자] 혈중 콜레스테롤 수치를 낮추는 스타틴을 장기 복용하는 데 따른 신규 당뇨병 발생 우려를 줄이면서 저밀도 지단백 콜레스테롤(LDL-C) 목표치에 조기 도달할 수 있는 대안으로 에제티미브 복합제가 주목받고 있다.한미약품은 지난달 27일부터 이틀간 열린 대한심뇌혈관질환예방학회 국제학술대회에서 개정된 이상지질혈증 진료지침에 따른 적극적인 LDL-C 관리 전략과 이상지질혈증 치료제 '로수젯'(성분 로수바스타틴·에제티미브)의 임상적 가치를 공유했다고 11일 밝혔다.개정된 지침에는 급성관상동맥증후군 환자의 경우 목표 수",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 한미약품이 이상지질혈증 치료제 '로수젯'의 임상적 가치를 발표 — 로수젯, 모달리티: 복합제, 적응증: LDL-C 관리, 단계: 발표, 금액: 해당 없음  \n[중요도] LDL-C 관리의 중요성이 강조되며, 시장에서의 경쟁력을 높일 수 있는 기회로 작용할 수 있음  \n[국내관련성] 국내 이상지질혈증 치료제 시장에서 한미약품의 로수젯이 주요 경쟁력을 가질 것으로 예상됨  \n[액션] Watch + 로수젯의 시장 반응 및 임상 결과를 지속적으로 모니터링할 필요가 있음",
+          "keywords": [
+            "LDL-C"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81615"
+        },
+        {
+          "id": "2026-12-12-0009",
+          "title": "신라젠 항암바이러스 기술, 일본 특허 등록",
+          "source": "히트뉴스",
+          "date": "2026-12-11",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "신라젠 항암바이러스 기술, 일본 특허 등록. [히트뉴스=김선경 기자] 신라젠(대표 한상규·박상근)은 항암바이러스의 체내 생존력을 높이는 기술인 '' 관련 특허가 일본 특허청(JPO)으로부터 등록 결정을 받았다고 11일 밝혔다.'SJ-640'은 바이러스 표면에 두 종류의 보체 조절단백질인 'CD55'와 'CD59'를 동시에 발현시키는 기술이다. 보체는 외부에서 침입한 세균이나 바이러스 등을 공격해 제거하는 면역 체계의 일부다. 기존 항암바이러스 치료제는 정맥 투여 시 혈액 속 보체의 공격을 받아 빠르게 사멸하는 한계가 있었다.신라젠은 이런 한계를 극복하기 위해 보체의 공격을 억",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 신라젠, 항암바이러스 기술 'SJ-640' 일본 특허 등록 — 신라젠, 항암바이러스, 적응증: 항암 치료, 단계: 특허 등록, 금액: 해당 없음  \n[중요도] 기술의 독창성과 보호가 향후 상용화 가능성에 긍정적 영향을 미침 — 성공  \n[국내관련성] 국내 항암 바이오 기업들, 특히 신라젠의 기술 발전에 직접적인 영향을 받을 수 있음  \n[액션] Watch + 신라젠의 기술 발전과 시장 반응을 지속적으로 모니터링할 필요가 있음",
+          "keywords": [
+            "JPO",
+            "SJ-640",
+            "CD55",
+            "CD59"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81609"
+        },
+        {
+          "id": "2026-12-12-0010",
+          "title": "듀켐바이오 파킨슨병 진단제, 내년 3분기 대만 품목허가 신청",
+          "source": "히트뉴스",
+          "date": "2026-12-10",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "general",
+          "summary": "듀켐바이오 파킨슨병 진단제, 내년 3분기 대만 품목허가 신청. [히트뉴스=최선재 기자] 듀켐바이오가 대만에 기술수출한 파킨슨병 진단용 방사성의약품의 현지 상업화가 추진된다. 대만 파트너사가 내년 3분기 품목허가 신청을 목표로 준비에 들어간 가운데 해당 진단제를 내년 주요 성장동력으로 제시했다.방사성의약품 전문기업 듀켐바이오(대표 김상우)는 대만 파트너사 펫팜바이오텍(PPhBio)이 파킨슨병 진단용 방사성의약품 '18F-FP-CIT'의 현지 품목허가 신청을 준비하고 있다고 10일 밝혔다. 신청 목표 시점은 내년 3분기로, 구체적인 일정은 현지 인허가 절차에 따라 달라질 수 있다.펫팜바이오텍은 지",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 듀켐바이오, 대만 파킨슨병 진단제 '18F-FP-CIT'의 품목허가 신청을 내년 3분기로 목표 — 방사성의약품, 파킨슨병, 구속력 없는 협약 단계.  \n[중요도] 기술수출을 통한 상업화 가능성이 높아 시장성과 투자 판단에 긍정적 영향을 미침.  \n[국내관련성] 국내 상장사인 듀켐바이오의 성장 가능성에 긍정적 영향을 미칠 수 있음.  \n[액션] Watch — 대만 시장에서의 성과가 국내 사업에 미치는 영향을 주의 깊게 살펴봐야 함.",
+          "keywords": [
+            "PPhBio",
+            "F-FP-CIT"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81557"
+        },
+        {
+          "id": "2026-12-12-0011",
+          "title": "Korea finally approved its first abortion pill. When can women actually get it? - Korea Biomedical Review",
+          "source": "Google News",
+          "date": "2026-12-09",
+          "origin": "domestic",
+          "section": "general",
+          "eventType": "regulatory",
+          "summary": "Korea finally approved its first abortion pill. When can women actually get it? Korea Biomedical Review",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다. 국내 바이오·제약 업계 관점에서 공급망·파트너 영향을 함께 점검하면 좋다.",
+          "investmentTakeaway": "[이벤트] 한국에서 첫 번째 낙태 약물 승인 — 약물명 미제공, 모달리티: 약물, 적응증: 낙태, 단계: 승인, 금액: 미제공  \n[중요도] 규제 변화로 인해 시장 접근성이 향상되어 관련 기업의 성장 가능성이 높아짐  \n[국내관련성] 국내 제약사 및 바이오 기업들이 이 시장에 진입할 수 있는 기회가 생김  \n[액션] Watch + 향후 시장 반응 및 관련 기업의 전략을 주의 깊게 살펴볼 필요가 있음",
+          "keywords": [
+            "MFDS approval",
+            "Korea",
+            "finally",
+            "approved",
+            "its",
+            "first"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 8,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmZGR1M2l0YkFoUGFLZkdWQlNZd3VUNGpHanY5dFZjSG1aOWdUVFR5ak53ZFZuaGZqcjNBbkdLQWtQcE1hNzlzdGpZeXpzbmRZQzBrSG5mbVY0R3FKLXJ3Y2J4Q1M4LVdPNW9CUVVR0gFyQVVfeXFMT0cxS1ZleXZicExVXy0wMlI0X29DOVlROGFFMFlpMUdFdkotNVg0MV8wYXVOUVJKa2JVZnRqSVFGTlhjZlFtSHk4N1FjLWY0RmFFLXI4MWo4eF9majBia1FlUmI2VUhuc0FoVE5UNWNmMGN3?oc=5"
+        },
+        {
+          "id": "2026-12-12-0012",
+          "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+          "source": "BioPharma Dive",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] Pinnacle과 Artiva의 역합병이 진행되었다 — Pinnacle, Artiva, 역합병, 금액 미제공  \n[중요도] 바이오텍 역합병이 활발하게 이루어지고 있어 시장의 트렌드를 반영한다 — 성공적인 합병 사례로 투자자 신뢰도 증가  \n[국내관련성] 국내 비상장사 중 역합병을 고려하는 기업에 영향 미칠 수 있음  \n[액션] Watch + 바이오텍 역합병 트렌드에 따른 국내 기업들의 반응을 주목할 필요가 있음",
+          "keywords": [
+            "OrbiMed-backed",
+            "Pinnacle",
+            "reverse",
+            "merges",
+            "Novo",
+            "Foundation"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/"
+        },
+        {
+          "id": "2026-12-12-0013",
+          "title": "What’s coming up at ATW 2027: an interview with Niamh Middlemass - RegMedNet",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "What’s coming up at ATW 2027: an interview with Niamh Middlemass RegMedNet",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] ATW 2027에서의 주요 발표 및 논의가 예정됨 — RegMedNet, 규제 관련, 글로벌 행사, 구체적 금액 없음.  \n[중요도] 규제 동향 및 정책 변화가 바이오 분야에 미치는 영향이 크기 때문에 중요함.  \n[국내관련성] 국내 바이오 기업들이 글로벌 규제 동향에 영향을 받을 수 있음.  \n[액션] Watch + 글로벌 규제 변화에 대한 모니터링 필요.",
+          "keywords": [
+            "gene therapy",
+            "What",
+            "coming",
+            "ATW",
+            "interview",
+            "with"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWY3dzF6UFNmRUJDcEo3YkRid2NuT1lFNWZOTk9jVXNySEN3aGdodi0zNTl5QjNvZ3V6Mk50Xzd6MXRtSWQ3Q0RpTFZpaVRqdmR2ck9KcXEtSkcwMWQ4Qy16bS10UXppaUFCM2REN2pIM0pNMVVzMGNVRnJRcWZNYVphN0VSVlh2ZFpaZmxBZFRKNWc?oc=5"
+        },
+        {
+          "id": "2026-12-12-0014",
+          "title": "Gene Therapy Pioneer Dr. Katherine High on the Trial the FDA Put on Hold - Stanford University",
+          "source": "Google News",
+          "date": "2026-12-08",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "Gene Therapy Pioneer Dr. Katherine High on the Trial the FDA Put on Hold Stanford University",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] FDA가 유전자 치료 임상을 보류 — 스탠포드 대학교, 유전자 치료, 특정 적응증, 보류, 금액 미제공  \n[중요도] 규제 문제로 인해 임상 진행이 지연되며, 이는 기술 상용화에 큰 영향을 미칠 수 있음  \n[국내관련성] 국내 직접 관련성 낮음  \n[액션] 리스크 체크 — FDA의 보류 결정은 향후 임상 성공 가능성에 부정적인 신호를 줄 수 있음",
+          "keywords": [
+            "gene therapy",
+            "Gene",
+            "Therapy",
+            "Pioneer",
+            "Katherine",
+            "High"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUJQVUpHWThMNk1Xb20tN045eGRDeDZoekE5Zm5QeG03VGE3YmpQVGxLRWNYUUVjOVo0MnFEYjZTWm5PYXBLb1BOM2l2amRQWG41SDg3V3VRZGlKdzVQR1BuenUxa2Jmbm9tcmdLMl9MMi1fckpoVldTc3NOM1JIV3ljNEEyb0UtS0VRNnhmYU43UUZvbkVwZmliR1VGRGdIYTBQRQ?oc=5"
+        },
+        {
+          "id": "2026-12-12-0015",
+          "title": "ApoE4, the ‘Alzheimer’s Gene’: What Carriers Should Know - Being Patient",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "general",
+          "eventType": "clinical",
+          "summary": "ApoE4, the ‘Alzheimer’s Gene’: What Carriers Should Know Being Patient",
+          "significance": "임상 마일스톤은 해당 모달리티·타깃의 리스크 프리미엄을 재조정할 수 있어 동일 적응증 경쟁사를 함께 모니터링하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] ApoE4 유전자와 알츠하이머병의 연관성에 대한 정보 제공 — 글로벌 연구, 유전자, 알츠하이머병, 단계 없음, 금액 없음  \n[중요도] 알츠하이머병의 유전적 요인 이해는 치료 개발 및 예방 전략에 중요한 기초 자료가 됨  \n[국내관련성] 국내 알츠하이머 관련 연구 및 치료제 개발에 영향을 미칠 수 있음  \n[액션] 딥다이브 / ApoE4의 역할과 관련된 연구 동향을 심층 분석할 필요가 있음",
+          "keywords": [
+            "gene therapy",
+            "ApoE4",
+            "the",
+            "Alzheimer",
+            "Gene",
+            "What"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmdZeGYzR2tESG5mSjZNdUVIVDd0ZXJwUk51b0JUbGNRMGdmelU1NHk1N3JWaEFCdjhtYVA1WnpmS2xHcUVjRXB6dHpNejJyZzFDbnFGUTkzSXhkQkVzam9nTHh2Um9TUW1sRVRfTk94UTF6R3B6YzAzUDB5cDFNY2Q1Yw?oc=5"
+        },
+        {
+          "id": "2026-12-12-0016",
+          "title": "Biocytogen Inks Antibody License Deal with Sanofi - Contract Pharma",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "deal",
+          "eventType": "partnership",
+          "summary": "Biocytogen Inks Antibody License Deal with Sanofi Contract Pharma",
+          "significance": "공동개발·라이선스 구조는 권리·마일스톤 분배에 따라 수익성이 달라지므로 계약 요약을 확인하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] Biocytogen이 Sanofi와 항체 라이선스 계약을 체결했다 — Biocytogen, 항체, 라이선스 계약, 금액 미제공.  \n[중요도] 기술적 협력으로 새로운 치료제 개발 가능성이 높아져 시장성에 긍정적 영향을 미칠 수 있다.  \n[국내관련성] 국내 비상장사인 에이치엘비와 유사한 항체 개발 경쟁에 영향을 줄 수 있다.  \n[액션] Watch + 향후 개발 동향 및 시장 반응을 주의 깊게 살펴볼 필요가 있다.",
+          "keywords": [
+            "pharma licensing deal",
+            "Biocytogen",
+            "Inks",
+            "Antibody",
+            "License",
+            "Deal"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkxFcnNMLVJuTmZYOVBYZHRZZ0tyQlV2NWRMUHZGdVA4eW5DQ3BzRUpWWHhGUm5SVTBzbGVwdVR0MGJSbmRSZzVSRzF5TVZvc2dIN3FMaGxQdlpyRjVZUTFESGhwRVlaZkZNNmRkUDRRY1YzNTJ3UEFneUxmZnpOR05mSDYtVEFrWHhpQXlfWGwyUFk2OEJpdloySQ?oc=5"
+        },
+        {
+          "id": "2026-12-12-0017",
+          "title": "Two FDA Approvals on the Same Day: Talquetamab and Teclistamab Expand Bispecific Therapy at First Myeloma Relapse - Oncodaily",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "Two FDA Approvals on the Same Day: Talquetamab and Teclistamab Expand Bispecific Therapy at First Myeloma Relapse Oncodaily",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] FDA가 Talquetamab와 Teclistamab의 승인을 동시에 발표 — 두 약물 모두 다발성 골수종 치료를 위한 이중특이성 항체, 승인 단계, 구체적 금액 미제공.  \n[중요도] 이중특이성 항체 치료의 승인으로 다발성 골수종 시장의 경쟁이 심화될 가능성이 높음.  \n[국내관련성] 국내 다발성 골수종 치료제 개발 중인 회사들, 예를 들어 셀트리온과 같은 기업에 긍정적 영향을 미칠 수 있음.  \n[액션] Watch + 이중특이성 항체의 시장 반응 및 경쟁 상황을 지속적으로 모니터링할 필요가 있음.",
+          "keywords": [
+            "bispecific antibody",
+            "Two",
+            "FDA",
+            "Approvals",
+            "the",
+            "Same"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hNEtnQzhyZ0l0RS04OWRzZFJEZ0FsMEJHbFprYUszTm5Gd2huRDE2cEtoUlN2Q3YzOGx3MDE5Y0F5TlJ5bWExb191MlpscHY4TzIwZDJZM1pPQlZRaUJTQmFGRUszcEF5a0RYeElJbFNSM0o0Y1E?oc=5"
+        },
+        {
+          "id": "2026-12-12-0018",
+          "title": "FDA Approves Talquetamab Combos for Early-Line R/R Multiple Myeloma - The American Journal of Managed Care",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "FDA Approves Talquetamab Combos for Early-Line R/R Multiple Myeloma The American Journal of Managed Care",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] FDA가 Talquetamab의 조합요법을 재발성/불응성 다발성 골수종에 대해 승인했다 — 회사명: Janssen, 모달리티: 항체, 적응증: 다발성 골수종, 단계: 승인, 금액: 해당 없음  \n[중요도] FDA 승인은 해당 치료법의 시장 진입 가능성을 높여 기술성과 시장성에 긍정적인 신호를 준다  \n[국내관련성] 국내 비상장·상장사·기술특례 후보 중 영향받는 곳: 삼성바이오로직스, 다발성 골수종 치료제 개발 중  \n[액션] Watch + Talquetamab의 상용화가 국내 시장에 미치는 영향을 분석할 필요가 있다",
+          "keywords": [
+            "bispecific antibody",
+            "FDA",
+            "Approves",
+            "Talquetamab",
+            "Combos",
+            "for"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazhCa3d5dUNLbnp5dTgzaWNBNy1DZE1xZTFzelZGRmNWZVBrR3BmYXl0WTNjQUNpbjFIX1VpVUdYdzNCcjYxel9mS2JkWWJzM1BkZi14TThUSTFuZE43NjRaX1pKT0lVZ2JkMzJaSEZpVnhnd3l6YXRxbE5ITkZfOGZ1a1B5SjVWNE5ySlE0cHUzZmNkWUZkdQ?oc=5"
+        },
+        {
+          "id": "2026-12-12-0019",
+          "title": "FDA OKs Talquetamab Combos in Early-Line R/R Multiple Myeloma - Medscape",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "regulatory",
+          "eventType": "regulatory",
+          "summary": "FDA OKs Talquetamab Combos in Early-Line R/R Multiple Myeloma Medscape",
+          "significance": "규제·허가 이슈는 승인 일정과 경쟁사 파이프라인 밸류에이션에 직접적인 영향을 줄 수 있어 후속 공문·가이드라인을 확인할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] FDA가 Talquetamab의 조기 치료를 위한 재발성/불응성 다발성 골수종 치료 조합을 승인했다 — Talquetamab, 항체, 재발성/불응성 다발성 골수종, 승인, 금액 미제공  \n[중요도] FDA의 승인은 Talquetamab의 시장 진입 가능성을 높여 기술성과 시장성에 긍정적 신호를 준다  \n[국내관련성] 국내 비상장사인 제넥신과 관련성이 있을 수 있으며, 다발성 골수종 치료제 개발에 영향을 미칠 수 있다  \n[액션] Watch + Talquetamab의 시장 반응 및 경쟁 상황을 주의 깊게 살펴볼 필요가 있다",
+          "keywords": [
+            "bispecific antibody",
+            "FDA",
+            "OKs",
+            "Talquetamab",
+            "Combos",
+            "Early-Line"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVzFPdlNxTmhyZWhEVTBoM21pajNFZWNqV09XQWZiZk9POUFmalZRMnZhWW5Bc0FTZ2U5LXc1OUtwc05GbXA2Wm9VOE9BenZ5VVdHT0pxYmZhQzRmMXZYYk5lRDctTVNHS2JEbkZRZ1ZtbnZjU3BhaEtBczQtOXZBSHgza203Yjl4bzB2N2xObk5KZC01NFNkNDM1U090YzlpbGRibVpLZXpfa2hj?oc=5"
+        },
+        {
+          "id": "2026-12-12-0020",
+          "title": "Roundup: Sobi Enters Partnership with Ribo for Six siRNA Programs, AbbVie & Latent Labs Enter AI Partnership - PharmExec.com",
+          "source": "Google News",
+          "date": "2026-12-10",
+          "origin": "global",
+          "section": "general",
+          "eventType": "partnership",
+          "summary": "Roundup: Sobi Enters Partnership with Ribo for Six siRNA Programs, AbbVie & Latent Labs Enter AI Partnership PharmExec.com",
+          "significance": "공동개발·라이선스 구조는 권리·마일스톤 분배에 따라 수익성이 달라지므로 계약 요약을 확인하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] Sobi가 Ribo와 6개의 siRNA 프로그램을 위한 파트너십을 체결했다 — Sobi, siRNA, 다양한 적응증, 구속력 없는 협약 단계.  \n[중요도] siRNA 기술의 발전과 파트너십은 시장 내 경쟁력을 높일 수 있는 중요한 요소이다.  \n[국내관련성] 국내 비상장사인 메디톡스가 siRNA 기술을 활용하고 있어 간접적인 영향이 있을 수 있다.  \n[액션] Watch + siRNA 분야의 발전과 경쟁 구도를 주의 깊게 살펴볼 필요가 있다.",
+          "keywords": [
+            "AI drug discovery partnership",
+            "Roundup",
+            "Sobi",
+            "Enters",
+            "Partnership",
+            "with"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR09IODhTN1ZJeERzOV9JNFZmWVBnYUYtS1BaRzVXbDhEUUpvek16VmpEdFVoNEhiVFhnRTNwOTFjemNpNVhlZVR2NC10ZENuMU1XTllxWExOczBYcVA2QUVGZnZDczhUalJ6M0p1SUstZnRjRDRHQV9OV1hoRUFWSzhVZTZrN0UycFRyOWJCakNrTlBwRFZfZzBzOTlPU29jZENSN01rMVE?oc=5"
+        },
+        {
+          "id": "2026-12-12-0021",
+          "title": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics - Investing News Network",
+          "source": "Google News",
+          "date": "2026-12-10",
+          "origin": "global",
+          "section": "general",
+          "eventType": "partnership",
+          "summary": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics Investing News Network",
+          "significance": "공동개발·라이선스 구조는 권리·마일스톤 분배에 따라 수익성이 달라지므로 계약 요약을 확인하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] AbbVie와 Latent Labs가 혁신적인 치료제 디자인을 위한 AI 파트너십을 체결했다 — AbbVie, AI, 혁신 치료제, 구속력 없는 협약 단계, 금액 미제공  \n[중요도] AI 기반의 치료제 개발은 시장 경쟁력을 높일 수 있어 투자자들에게 긍정적인 신호가 될 수 있다 — 성공 관점  \n[국내관련성] 국내 AI 기반 바이오 스타트업들이 이와 유사한 기술 개발에 나설 가능성이 있다 — 예: 카카오헬스케어  \n[액션] Watch — AI 기술의 발전이 치료제 개발에 미치는 영향을 지속적으로 모니터링할 필요가 있다.",
+          "keywords": [
+            "AI drug discovery partnership",
+            "AbbVie",
+            "and",
+            "Latent",
+            "Labs",
+            "Announce"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGZDcFhFRC1rc1RDNHRVVkdlejc1QmhxUllUc1UxTll6V3JNY3lGZVREVG5YRE5JNW5fTnM5WE55ZFJnU1hVUUFGMXFzSjM2cGp0Snc4YlVzem9OOXhwSERBcFlVVzdwOGo1bnhYUHBYRWZLZ0J6NzZKUXU2WThBM3ppREstWXZBb0d3OFBrVGJjQ3hvb2hUVFo0Zk9UOVlrbl93ZElvQ1NCbWlmOTMta0taOA?oc=5"
+        },
+        {
+          "id": "2026-12-12-0022",
+          "title": "Evogene expands University of Toronto cancer research partnership - PharmaTimes",
+          "source": "Google News",
+          "date": "2026-12-09",
+          "origin": "global",
+          "section": "general",
+          "eventType": "partnership",
+          "summary": "Evogene expands University of Toronto cancer research partnership PharmaTimes",
+          "significance": "공동개발·라이선스 구조는 권리·마일스톤 분배에 따라 수익성이 달라지므로 계약 요약을 확인하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] Evogene가 토론토 대학교와의 암 연구 파트너십을 확대했다 — Evogene, 파트너십, 암 연구, 구속력 없는 협약 단계.  \n[중요도] 새로운 연구 협력은 기술 개발과 시장 진입 가능성을 높일 수 있어 중요하다.  \n[국내관련성] 국내 직접 관련성 낮음.  \n[액션] Watch - 암 연구 분야의 발전을 주시할 필요가 있다.",
+          "keywords": [
+            "AI drug discovery partnership",
+            "Evogene",
+            "expands",
+            "University",
+            "Toronto",
+            "cancer"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRm9iYkIyT19WZjgyRVJfR2YzdlBIQXZOZ0c2YlR5bmFjbVZFSGMyeHpBYUg4Q2Z6RV9RaFAwaGVUejNXczlINDJLczlrOVRQdGk4a2NVS2puanV1SS0zWk54My04NnFFc29tWXdtdXFTN0Z5dnp5MHZZU0drbjdEeVB1VkNkdWpuMHM0TFRfeC1wUk9ORmFfQnRQNA?oc=5"
+        },
+        {
+          "id": "2026-12-12-0023",
+          "title": "Nurix Regains Rights to STAT6 Programs as Sanofi Exits Collaboration - Pharmaceutical Executive",
+          "source": "Google News",
+          "date": "2026-12-09",
+          "origin": "global",
+          "section": "general",
+          "eventType": "partnership",
+          "summary": "Nurix Regains Rights to STAT6 Programs as Sanofi Exits Collaboration Pharmaceutical Executive",
+          "significance": "공동개발·라이선스 구조는 권리·마일스톤 분배에 따라 수익성이 달라지므로 계약 요약을 확인하는 것이 좋다.",
+          "investmentTakeaway": "[이벤트] Sanofi가 Nurix와의 협업을 종료하며 STAT6 프로그램에 대한 권리를 Nurix가 회복했다 — Nurix, STAT6 모달리티, 적응증 미제공, 구속력 없는 협약 단계.  \n[중요도] 협업 종료는 Nurix의 기술 개발 방향과 자금 조달에 영향을 미칠 수 있어 중요하다 — 성공/실패 관점.  \n[국내관련성] 국내 직접 관련성 낮음.  \n[액션] Watch + Nurix의 향후 개발 계획 및 자금 조달 상황을 주의 깊게 지켜봐야 함.",
+          "keywords": [
+            "AI drug discovery partnership",
+            "Nurix",
+            "Regains",
+            "Rights",
+            "STAT6",
+            "Programs"
+          ],
+          "importanceScore": 8,
+          "investorRelevanceScore": 8,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2I4SDg3Wjg2TC1KdS1JdUd2ODlLLW5IOGZyM0t5Z3lHN1ZCaks5aktVMWRRZkpfRFlfNk54U0ExUjc3UzVfN1dKb3ZBWVV0V294cm5BTHQzYzAtVk9vcGtDX0xUWmQ4ZEtYeWxnYzNlQjIxVmVHS3FGdlpuanRjT2hvWWtrVnQySWo1U1ZiSWNHdEtsa0xyTA?oc=5"
+        },
+        {
+          "id": "2026-12-12-0024",
+          "title": "Canada’s viral vector revolution: How biotechnology is reshaping medicine in 2026 - Digital Journal",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "paper",
+          "eventType": "publication",
+          "summary": "Canada’s viral vector revolution: How biotechnology is reshaping medicine in 2026 Digital Journal",
+          "significance": "학술·공개 데이터는 장기 기술·안전성 논쟁에 쓰이므로 규제 당국 코멘트와의 연계 여부를 추적할 필요가 있다.",
+          "investmentTakeaway": "[이벤트] 캐나다의 바이러스 벡터 혁명이 2026년 의학을 재편하고 있다는 내용의 기사 발표 — 바이러스 벡터, 바이오테크, 의학 혁신, 2026년 전망 등 핵심 팩트 포함.  \n[중요도] 바이오 기술의 발전이 의학 분야에 미치는 영향과 시장의 변화 가능성을 제시하기 때문에 중요하다.  \n[국내관련성] 국내 바이오 기업들이 바이러스 벡터 기술을 활용할 가능성이 있어 관련성이 있다.  \n[액션] 딥다이브 + 바이러스 벡터 기술의 발전이 국내 시장에 미치는 영향을 분석할 필요가 있다.",
+          "keywords": [
+            "gene therapy",
+            "Canada",
+            "viral",
+            "vector",
+            "revolution",
+            "How"
+          ],
+          "importanceScore": 7,
+          "investorRelevanceScore": 7,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlFsaXY1ZzZXSk1hZ3lBaUNoMnN3MkE5czlha2lKUTdHN0Y4NEpCb21pZy1ObUFPcF9OS0RmVGhzR1NUaGlsUHB4b3dhUThfbHJSZ3dBWlhXakprUGw0dnZwVkFPRTBvZmV5TnZ3N1lac0tjaFZkVWZkSFRhNFBoVGRyU2gySnZ1RTFEOGFFVWhWY2lhRDdiR3ZSenU2UUxVYXFRNzJ4Q25TSkw5ajVOVTVla1Q1T05OMDVN?oc=5"
+        },
+        {
+          "id": "2026-12-12-0025",
+          "title": "Nanoscope Therapeutics Announces Publication of the Largest Longitudinal Natural History Study of Retinitis Pigmentosa - BioSpace",
+          "source": "Google News",
+          "date": "2026-12-11",
+          "origin": "global",
+          "section": "paper",
+          "eventType": "general",
+          "summary": "Nanoscope Therapeutics Announces Publication of the Largest Longitudinal Natural History Study of Retinitis Pigmentosa BioSpace",
+          "significance": "업계 동향 파악용 기사로, 파이프라인·규제·BD 맥락에서 후속 기사가 이어지는지 확인하면 된다.",
+          "investmentTakeaway": "[이벤트] Nanoscope Therapeutics가 망막색소변성증에 대한 대규모 장기 자연사 연구 결과를 발표했다 — Nanoscope Therapeutics, 연구 결과 발표, 망막색소변성증, 단계 없음, 금액 없음  \n[중요도] 이 연구는 망막색소변성증의 자연사에 대한 이해를 높여 향후 치료 개발에 기여할 수 있다 — 기술성 관점에서 중요  \n[국내관련성] 국내 비상장사인 바이오 기업들이 망막색소변성증 치료제 개발에 참고할 수 있는 연구 결과  \n[액션] Watch + 향후 치료제 개발에 미치는 영향을 지속적으로 모니터링할 필요가 있다",
+          "keywords": [
+            "gene therapy",
+            "Nanoscope",
+            "Therapeutics",
+            "Announces",
+            "Publication",
+            "the"
+          ],
+          "importanceScore": 5,
+          "investorRelevanceScore": 5,
+          "koreaRelevanceScore": 4,
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYTB4SlVSYWVtNy0za21Yc09KVXhzZUE4YWdMVFpqVE1UUFRJQWk0QXp2OE9FOUM4eFZnMEdya0ZnQVQ3X3FHWW1PTnBVZVMtdDdqc1JIS242S3M3V3RVdWhSbHhhVzdwQnVVZFQyejVCM25kYUNMYmpwMy1WT2RvOUpySkRNNGFIdGRTYWd4UlZaTkxNcXo0a1lNVDNKOTFlRHEzdU45NDVVNVZhRXd5RVlpSFZxNi1DaFVycFRrT3g4VXgzeXEtbGczR3QzbnJzWVcyaWJ2MFNGb3hxSzRVdDZnVHc1dzRVcHFERUxmRQ?oc=5"
+        }
+      ]
+    },
+    {
       "reportDate": "2026-12-11",
       "title": "2026-12-11 바이오 투자 인텔리전스",
       "executiveHighlights": [
